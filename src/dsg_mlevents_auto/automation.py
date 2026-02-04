@@ -217,6 +217,7 @@ def run_search(
             slow_mo=slow_mo,
             args=[
                 "--start-maximized",
+                "--auto-open-devtools-for-tabs",
             ],
         )
         context = browser.new_context(viewport=None, no_viewport=True)
@@ -241,14 +242,20 @@ def run_search(
         page.on("request", handle_request)
         page.goto(url, wait_until="domcontentloaded")
         if browse_path:
+            page.wait_for_timeout(7000)
             base_url = url.replace("/homr", "", 1) if "/homr" in url else url
             if base_url.endswith("/") or browse_path.startswith("/"):
                 target_browse_url = f"{base_url}{browse_path}"
             else:
                 target_browse_url = f"{base_url}/{browse_path}"
             page.goto(target_browse_url, wait_until="domcontentloaded")
+            # Browse: zoom + start capture immediately after navigation trigger.
+            page.evaluate("document.documentElement.style.zoom = '0.7';")
+            capture_enabled = True
+            page.wait_for_timeout(15000)
+            capture_enabled = False
         if query:
-            page.wait_for_timeout(1000)
+            page.wait_for_timeout(7000)
             search_box = _find_search_box(page)
             if search_box is None:
                 browser.close()
@@ -258,6 +265,8 @@ def run_search(
             capture_enabled = True
             search_box.fill(query)
             search_box.press("Enter")
+            # Search: zoom + capture immediately after search trigger.
+            page.evaluate("document.documentElement.style.zoom = '0.7';")
 
         try:
             page.wait_for_load_state("networkidle", timeout=15000)
@@ -267,25 +276,28 @@ def run_search(
         needs_sort = bool(sort_value and sort_value != default_sort)
         needs_view = bool(view_value and view_value != "48")
 
-        # IMPORTANT: Capture must happen immediately after search/browse results load.
-        # If Sort/View are changed, capture must happen immediately after those UI changes.
-        if not needs_sort and not needs_view:
-            # Keep capture window open longer to catch late ml/v1/events calls.
-            if not capture_enabled:
-                capture_enabled = True
+        # If Search was used, capture already started at the trigger; keep it open for 15s.
+        if query:
             page.wait_for_timeout(15000)
             capture_enabled = False
         else:
-            _apply_sort_if_needed(page, sort_value=sort_value, default_sort=default_sort)
-            _apply_view_if_needed(page, view_value=view_value)
-            captured_payloads.clear()
-            try:
-                page.wait_for_load_state("networkidle", timeout=15000)
-            except PlaywrightTimeoutError:
-                pass
-            capture_enabled = True
-            page.wait_for_timeout(15000)
-            capture_enabled = False
+            # IMPORTANT: Browse capture happens after navigation (handled above).
+            if not needs_sort and not needs_view:
+                if not capture_enabled:
+                    capture_enabled = True
+                page.wait_for_timeout(15000)
+                capture_enabled = False
+            else:
+                _apply_sort_if_needed(page, sort_value=sort_value, default_sort=default_sort)
+                _apply_view_if_needed(page, view_value=view_value)
+                captured_payloads.clear()
+                try:
+                    page.wait_for_load_state("networkidle", timeout=15000)
+                except PlaywrightTimeoutError:
+                    pass
+                capture_enabled = True
+                page.wait_for_timeout(15000)
+                capture_enabled = False
 
         if keep_open:
             try:
