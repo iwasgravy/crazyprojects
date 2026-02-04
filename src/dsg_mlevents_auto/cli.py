@@ -17,7 +17,7 @@ def main():
 )
 @click.option(
     "--headed/--headless",
-    default=False,
+    default=True,
     show_default=True,
     help="Run with a visible browser window.",
 )
@@ -59,7 +59,6 @@ def search_cmd(
     browse_path = None
     if data["search_type"] == "Search":
         query = data["term"]
-        default_sort = "Most Relevant"
     else:
         family_page = data["family_page"]
         if family_page.startswith("http://") or family_page.startswith("https://"):
@@ -67,7 +66,6 @@ def search_cmd(
         else:
             browse_path = family_page
         query = None
-        default_sort = "Featured"
 
     result = run_search(
         url=target_url,
@@ -77,8 +75,7 @@ def search_cmd(
         search_type=data["search_type"],
         apply_filters=data["apply_filters"],
         sort_value=data["sort"],
-        default_sort=default_sort,
-        view_value=data["view"],
+        size_value=data["size"],
         keep_open=keep_open,
         headless=not headed,
         slow_mo=slow_mo,

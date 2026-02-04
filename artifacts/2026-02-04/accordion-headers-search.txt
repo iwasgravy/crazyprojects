@@ -1,0 +1,12 @@
+Shop by Category
+Gender
+Brand
+Product Type
+Activity
+Mens Shoe Size
+Womens Shoe Size
+Kids Shoe Size
+Shoe Width
+Color
+Sale
+Price

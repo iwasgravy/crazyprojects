@@ -18,7 +18,7 @@ def show_test_data_modal() -> dict | None:
     term_var = tk.StringVar()
     family_page_var = tk.StringVar()
     sort_var = tk.StringVar(value="Most Relevant")
-    view_var = tk.StringVar(value="48")
+    size_var = tk.StringVar(value="48")
     apply_filters_var = tk.BooleanVar(value=False)
     result: dict | None = None
 
@@ -80,7 +80,7 @@ def show_test_data_modal() -> dict | None:
             "term": term,
             "family_page": family_page,
             "sort": sort_var.get(),
-            "view": view_var.get(),
+            "size": size_var.get(),
             "apply_filters": apply_filters_var.get(),
         }
         dialog.destroy()
@@ -118,8 +118,8 @@ def show_test_data_modal() -> dict | None:
     sort_menu.grid(row=3, column=1, sticky="ew", padx=(8, 0), pady=(8, 0))
 
     tk.Label(container, text="View").grid(row=4, column=0, sticky="w", pady=(8, 0))
-    view_menu = tk.OptionMenu(container, view_var, "48", "96", "144")
-    view_menu.grid(row=4, column=1, sticky="ew", padx=(8, 0), pady=(8, 0))
+    size_menu = tk.OptionMenu(container, size_var, "48", "96", "144")
+    size_menu.grid(row=4, column=1, sticky="ew", padx=(8, 0), pady=(8, 0))
 
     apply_filters_check = tk.Checkbutton(container, text="Apply filters?", variable=apply_filters_var)
     apply_filters_check.grid(row=5, column=0, columnspan=2, sticky="w", pady=(8, 0))
@@ -143,6 +143,92 @@ def show_test_data_modal() -> dict | None:
     tk.Button(button_frame, text="Cancel", command=on_cancel, width=10).grid(row=0, column=1)
 
     set_mode()
+    dialog.protocol("WM_DELETE_WINDOW", on_cancel)
+    dialog.wait_window()
+    root.destroy()
+    return result
+
+
+def show_filters_modal(facets: list[dict]) -> dict[str, list[str]] | None:
+    root = tk.Tk()
+    root.withdraw()
+
+    dialog = tk.Toplevel(root)
+    dialog.title("Select Filters")
+    dialog.resizable(True, True)
+    dialog.grab_set()
+
+    selections: dict[str, list[str]] = {}
+    result: dict[str, list[str]] | None = None
+
+    container = tk.Frame(dialog, padx=16, pady=16)
+    container.grid(row=0, column=0, sticky="nsew")
+
+    dialog.rowconfigure(0, weight=1)
+    dialog.columnconfigure(0, weight=1)
+
+    canvas = tk.Canvas(container, borderwidth=0, highlightthickness=0)
+    scroll = tk.Scrollbar(container, orient="vertical", command=canvas.yview)
+    scrollable = tk.Frame(canvas)
+    scrollable.bind(
+        "<Configure>",
+        lambda e: canvas.configure(scrollregion=canvas.bbox("all")),
+    )
+    canvas.create_window((0, 0), window=scrollable, anchor="nw")
+    canvas.configure(yscrollcommand=scroll.set)
+
+    canvas.grid(row=0, column=0, sticky="nsew")
+    scroll.grid(row=0, column=1, sticky="ns")
+    container.rowconfigure(0, weight=1)
+    container.columnconfigure(0, weight=1)
+
+    if not facets:
+        tk.Label(scrollable, text="No filters found.").grid(row=0, column=0, sticky="w")
+    else:
+        row_idx = 0
+        for facet in facets:
+            name = facet.get("name") or "Unknown"
+            values = facet.get("values") or []
+            tk.Label(scrollable, text=name, font=("Segoe UI", 10, "bold")).grid(
+                row=row_idx, column=0, sticky="w", pady=(8, 0)
+            )
+            row_idx += 1
+            selections[name] = []
+            for value in values:
+                label = value.get("value") or ""
+                count = value.get("count")
+                display = f"{label} ({count})" if count is not None else label
+                var = tk.BooleanVar(value=False)
+
+                def _toggle(v=var, facet_name=name, value_label=label):
+                    if v.get():
+                        selections[facet_name].append(value_label)
+                    elif value_label in selections[facet_name]:
+                        selections[facet_name].remove(value_label)
+
+                cb = tk.Checkbutton(scrollable, text=display, variable=var, command=_toggle)
+                cb.grid(row=row_idx, column=0, sticky="w")
+                row_idx += 1
+
+    button_frame = tk.Frame(container)
+    button_frame.grid(row=1, column=0, pady=(12, 0), sticky="e")
+
+    def on_run():
+        nonlocal result
+        # Drop empty selections.
+        result = {k: v for k, v in selections.items() if v}
+        dialog.destroy()
+
+    def on_cancel():
+        dialog.destroy()
+
+    tk.Button(button_frame, text="Apply Filters", command=on_run, width=14).grid(
+        row=0, column=0, padx=(0, 8)
+    )
+    tk.Button(button_frame, text="Cancel", command=on_cancel, width=10).grid(row=0, column=1)
+
+    dialog.geometry("520x520")
+    dialog.minsize(520, 520)
     dialog.protocol("WM_DELETE_WINDOW", on_cancel)
     dialog.wait_window()
     root.destroy()

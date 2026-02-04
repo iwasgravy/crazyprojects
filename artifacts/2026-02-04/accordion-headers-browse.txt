@@ -1,0 +1,6 @@
+Brand
+Mens Shoe Size
+Shoe Width
+Color
+Sale
+Price

@@ -1,0 +1,747 @@
+{
+  "url": "https://api-search.dickssportinggoods.com/prodauth/ml/v1/events",
+  "method": "PUT",
+  "query_params": {},
+  "payload": {
+    "channel": "web",
+    "date": "2026-02-04",
+    "result": {
+      "facets": [
+        {
+          "facet": "X_BRAND",
+          "values": [
+            {
+              "value": "adidas",
+              "count": 44
+            },
+            {
+              "value": "Allbirds",
+              "count": 1
+            },
+            {
+              "value": "ASICS",
+              "count": 9
+            },
+            {
+              "value": "Birkenstock",
+              "count": 12
+            },
+            {
+              "value": "Brooks",
+              "count": 1
+            },
+            {
+              "value": "Cole Haan",
+              "count": 3
+            },
+            {
+              "value": "Columbia",
+              "count": 7
+            },
+            {
+              "value": "Converse",
+              "count": 20
+            },
+            {
+              "value": "Crocs",
+              "count": 81
+            },
+            {
+              "value": "Hey Dude",
+              "count": 59
+            },
+            {
+              "value": "Hoka",
+              "count": 14
+            },
+            {
+              "value": "Jordan",
+              "count": 16
+            },
+            {
+              "value": "K-Swiss",
+              "count": 4
+            },
+            {
+              "value": "Kane",
+              "count": 23
+            },
+            {
+              "value": "KEEN",
+              "count": 2
+            },
+            {
+              "value": "Merrell",
+              "count": 4
+            },
+            {
+              "value": "Minnetonka",
+              "count": 2
+            },
+            {
+              "value": "New Balance",
+              "count": 20
+            },
+            {
+              "value": "Nike",
+              "count": 83
+            },
+            {
+              "value": "Oakley",
+              "count": 1
+            },
+            {
+              "value": "OluKai",
+              "count": 24
+            },
+            {
+              "value": "On",
+              "count": 22
+            },
+            {
+              "value": "PUMA",
+              "count": 11
+            },
+            {
+              "value": "Reebok",
+              "count": 11
+            },
+            {
+              "value": "Rocky",
+              "count": 1
+            },
+            {
+              "value": "Salomon",
+              "count": 1
+            },
+            {
+              "value": "Saucony",
+              "count": 4
+            },
+            {
+              "value": "SOREL",
+              "count": 1
+            },
+            {
+              "value": "Sperry",
+              "count": 18
+            },
+            {
+              "value": "Teva",
+              "count": 3
+            },
+            {
+              "value": "Timberland",
+              "count": 2
+            },
+            {
+              "value": "TYR",
+              "count": 1
+            },
+            {
+              "value": "UGG",
+              "count": 2
+            },
+            {
+              "value": "Under Armour",
+              "count": 4
+            },
+            {
+              "value": "Vans",
+              "count": 21
+            },
+            {
+              "value": "Vionic",
+              "count": 2
+            },
+            {
+              "value": "Wolf & Shepherd",
+              "count": 1
+            },
+            {
+              "value": "XtraTuf",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "facet": "5212",
+          "values": [
+            {
+              "value": "2.0",
+              "count": 3
+            },
+            {
+              "value": "3.0",
+              "count": 10
+            },
+            {
+              "value": "3.5",
+              "count": 24
+            },
+            {
+              "value": "4.0",
+              "count": 91
+            },
+            {
+              "value": "4.5",
+              "count": 56
+            },
+            {
+              "value": "5.0",
+              "count": 110
+            },
+            {
+              "value": "5.5",
+              "count": 66
+            },
+            {
+              "value": "6.0",
+              "count": 155
+            },
+            {
+              "value": "6.5",
+              "count": 101
+            },
+            {
+              "value": "7.0",
+              "count": 227
+            },
+            {
+              "value": "7.5",
+              "count": 193
+            },
+            {
+              "value": "8.0",
+              "count": 388
+            },
+            {
+              "value": "8.5",
+              "count": 262
+            },
+            {
+              "value": "9.0",
+              "count": 385
+            },
+            {
+              "value": "9.5",
+              "count": 272
+            },
+            {
+              "value": "10.0",
+              "count": 375
+            },
+            {
+              "value": "10.5",
+              "count": 253
+            },
+            {
+              "value": "11.0",
+              "count": 358
+            },
+            {
+              "value": "11.5",
+              "count": 242
+            },
+            {
+              "value": "12.0",
+              "count": 359
+            },
+            {
+              "value": "12.5",
+              "count": 87
+            },
+            {
+              "value": "13.0",
+              "count": 340
+            },
+            {
+              "value": "13.5",
+              "count": 8
+            },
+            {
+              "value": "14.0",
+              "count": 252
+            },
+            {
+              "value": "14.5",
+              "count": 1
+            },
+            {
+              "value": "15.0",
+              "count": 69
+            },
+            {
+              "value": "16.0",
+              "count": 3
+            },
+            {
+              "value": "17.0",
+              "count": 2
+            },
+            {
+              "value": "18.0",
+              "count": 1
+            },
+            {
+              "value": "19.0",
+              "count": 3
+            },
+            {
+              "value": "38.0",
+              "count": 3
+            },
+            {
+              "value": "39.0",
+              "count": 2
+            },
+            {
+              "value": "40.0",
+              "count": 1
+            },
+            {
+              "value": "41.0",
+              "count": 1
+            },
+            {
+              "value": "42.0",
+              "count": 2
+            },
+            {
+              "value": "43.0",
+              "count": 4
+            },
+            {
+              "value": "44.0",
+              "count": 4
+            },
+            {
+              "value": "45.0",
+              "count": 2
+            },
+            {
+              "value": "46.0",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "facet": "5471",
+          "values": [
+            {
+              "value": "Narrow",
+              "count": 1
+            },
+            {
+              "value": "Medium",
+              "count": 534
+            },
+            {
+              "value": "Wide",
+              "count": 21
+            },
+            {
+              "value": "Extra Wide",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "facet": "3232",
+          "values": [
+            {
+              "value": "White",
+              "count": 224
+            },
+            {
+              "value": "Black",
+              "count": 219
+            },
+            {
+              "value": "Gray",
+              "count": 144
+            },
+            {
+              "value": "Blue",
+              "count": 137
+            },
+            {
+              "value": "Brown",
+              "count": 103
+            },
+            {
+              "value": "Multi",
+              "count": 89
+            },
+            {
+              "value": "Tan",
+              "count": 76
+            },
+            {
+              "value": "Green",
+              "count": 74
+            },
+            {
+              "value": "Red",
+              "count": 55
+            },
+            {
+              "value": "Yellow",
+              "count": 34
+            },
+            {
+              "value": "Pink",
+              "count": 29
+            },
+            {
+              "value": "Orange",
+              "count": 21
+            },
+            {
+              "value": "Purple",
+              "count": 16
+            }
+          ]
+        },
+        {
+          "facet": "5004",
+          "values": [
+            {
+              "value": "Sale",
+              "count": 168
+            }
+          ]
+        },
+        {
+          "facet": "dickssportinggoodsofferprice",
+          "values": [
+            {
+              "value": "*-25",
+              "count": 7
+            },
+            {
+              "value": "25-50",
+              "count": 64
+            },
+            {
+              "value": "50-100",
+              "count": 320
+            },
+            {
+              "value": "100-150",
+              "count": 178
+            },
+            {
+              "value": "150-250",
+              "count": 92
+            }
+          ]
+        },
+        {
+          "facet": "X_BazaarVoice_ratings_DSG",
+          "values": [
+            {
+              "value": "5",
+              "count": 65
+            },
+            {
+              "value": "4+",
+              "count": 373
+            },
+            {
+              "value": "3+",
+              "count": 405
+            },
+            {
+              "value": "2+",
+              "count": 407
+            },
+            {
+              "value": "1+",
+              "count": 410
+            }
+          ]
+        }
+      ],
+      "flags": {
+        "mlBypass": false,
+        "mlGroup": "",
+        "mlRank": false,
+        "mlRewrite": false,
+        "mlSpelling": false
+      },
+      "items": [
+        {
+          "id": "25NWBM9060BLKWHTXMNS",
+          "num": 1,
+          "type": "PP"
+        },
+        {
+          "id": "22NIKMRMX270XXXXXMNS",
+          "num": 3,
+          "type": "P"
+        },
+        {
+          "id": "24MAZMCLD6WHTXXXXMNS",
+          "num": 5,
+          "type": "PP"
+        },
+        {
+          "id": "24NIKMDNKLWRTRVRKMNS",
+          "num": 6,
+          "type": "PP"
+        },
+        {
+          "id": "26NEWACASU860V2BLKATM",
+          "num": 7,
+          "type": "PP"
+        },
+        {
+          "id": "25NIKMCASUC1TYBLKGFDA",
+          "num": 9,
+          "type": "PP"
+        },
+        {
+          "id": "24MAZMCLDNV2BLKXXMNS",
+          "num": 10,
+          "type": "PP"
+        },
+        {
+          "id": "24NWBM2002RNVYRDXMNS",
+          "num": 12,
+          "type": "PP"
+        },
+        {
+          "id": "16NIKMRFRC1GRYWHTLFS",
+          "num": 13,
+          "type": "P"
+        },
+        {
+          "id": "24FHQMCLFTN10BLCKMNS",
+          "num": 15,
+          "type": "P"
+        },
+        {
+          "id": "22MAZMRGRDVWHTLVXMNS",
+          "num": 17,
+          "type": "P"
+        },
+        {
+          "id": "24MAZMCLDX4BLKCLXMNS",
+          "num": 19,
+          "type": "P"
+        },
+        {
+          "id": "24NIKMVMR5VLTBLKXMNS",
+          "num": 20,
+          "type": "P"
+        },
+        {
+          "id": "19NIKMRMX90WHTGRYMNS",
+          "num": 23,
+          "type": "P"
+        },
+        {
+          "id": "23NIKMNKP6000XXXXMNS",
+          "num": 24,
+          "type": "P"
+        },
+        {
+          "id": "23ADIASMBGWHTBLKWMNS",
+          "num": 26,
+          "type": "P"
+        },
+        {
+          "id": "22ADIMLTRBST10TRPMNS",
+          "num": 27,
+          "type": "P"
+        },
+        {
+          "id": "22MAZMRGRCLBHSWHTMNS",
+          "num": 30,
+          "type": "P"
+        },
+        {
+          "id": "25NEWACASU740BSQNGBBE",
+          "num": 31,
+          "type": "P"
+        },
+        {
+          "id": "25BROMRUNNDRNLNGTSFBC",
+          "num": 34,
+          "type": "P"
+        },
+        {
+          "id": "22NIKMRFRC107LV8NMNSB",
+          "num": 35,
+          "type": "P"
+        },
+        {
+          "id": "22NWBM574BLKWHTXXMNS",
+          "num": 37,
+          "type": "P"
+        },
+        {
+          "id": "24JDNAJRDNSPZKLWSMNS",
+          "num": 38,
+          "type": "P"
+        },
+        {
+          "id": "25ONXMCASUCLD6VRSBDBF",
+          "num": 40,
+          "type": "P"
+        },
+        {
+          "id": "23MAZMCLDTLTWHTBLMNS",
+          "num": 41,
+          "type": "P"
+        },
+        {
+          "id": "25MAZMCLD6WPLYWLFMNS",
+          "num": 43,
+          "type": "P"
+        },
+        {
+          "id": "23NWBW480WHTWHTXXFTW",
+          "num": 44,
+          "type": "P"
+        },
+        {
+          "id": "24ASIMGL1130BLKSLMNS",
+          "num": 47,
+          "type": "P"
+        },
+        {
+          "id": "24ADIMHNDBLLSPZLGMNS",
+          "num": 48,
+          "type": "P"
+        },
+        {
+          "id": "24NIKMKLLSHTWHTBRMNS",
+          "num": 50,
+          "type": "P"
+        },
+        {
+          "id": "24NIKMFRMTCN6BLKWPRF",
+          "num": 51,
+          "type": "P"
+        },
+        {
+          "id": "22NIKMRMXSCPLTGRYMNS",
+          "num": 53,
+          "type": "P"
+        },
+        {
+          "id": "24FHQMBND9DRZZLDWMNS",
+          "num": 54,
+          "type": "P"
+        },
+        {
+          "id": "22NWBM574V2SPRTVRMNS",
+          "num": 56,
+          "type": "P"
+        },
+        {
+          "id": "22MAZMCLDMNSTRCLXMNS",
+          "num": 57,
+          "type": "P"
+        },
+        {
+          "id": "23ADIMLTRBST10CRDMNS",
+          "num": 59,
+          "type": "P"
+        },
+        {
+          "id": "16NIKMRMNRCHVWHTNNNT",
+          "num": 60,
+          "type": "P"
+        },
+        {
+          "id": "24NIKMV5RNRBLKNTHMNS",
+          "num": 62,
+          "type": "P"
+        },
+        {
+          "id": "20NIKMRJRDN1LWWHTNKE",
+          "num": 63,
+          "type": "P"
+        },
+        {
+          "id": "24NIKMRMXLPHTRNR6PRF",
+          "num": 65,
+          "type": "P"
+        },
+        {
+          "id": "23NWBW530WHTGRNXXFTW",
+          "num": 66,
+          "type": "P"
+        },
+        {
+          "id": "25ADIMCASUKPTR40BGPBC",
+          "num": 68,
+          "type": "P"
+        },
+        {
+          "id": "23ADIMKPTR30BGLMXMNS",
+          "num": 69,
+          "type": "P"
+        },
+        {
+          "id": "23ADIMCMPS00SGRNWMNS",
+          "num": 71,
+          "type": "P"
+        },
+        {
+          "id": "25NIKMCASUCRTVSNLNDCB",
+          "num": 72,
+          "type": "P"
+        },
+        {
+          "id": "23FHQMTRNSPRTVCDHMNS",
+          "num": 74,
+          "type": "P"
+        },
+        {
+          "id": "25JORACASURJRDN1MDNOS",
+          "num": 75,
+          "type": "P"
+        },
+        {
+          "id": "25NIKMGTBLKGMXXXXMNS",
+          "num": 77,
+          "type": "P"
+        },
+        {
+          "id": "25NEWMCASU550PRMBLFCF",
+          "num": 78,
+          "type": "P"
+        }
+      ],
+      "took": 0,
+      "total": 537,
+      "type": null
+    },
+    "search": {
+      "category": "12301_202112",
+      "filters": [],
+      "page": 0,
+      "size": 48,
+      "sort": 5,
+      "term": null,
+      "type": "PLP"
+    },
+    "source": "/v2/search",
+    "store": "DSG",
+    "time": 1770214256881,
+    "track": {
+      "AdobeMCVID": "58766775391908226871276015749741416184",
+      "CustomerKey": "",
+      "DeviceID": "",
+      "Loyalty": "",
+      "Webstore": ""
+    },
+    "type": "S",
+    "id": "9c5b97d8-38e1-46e8-b112-173577b68b8e"
+  },
+  "raw_payload": null
+}
