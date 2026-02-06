@@ -99,35 +99,138 @@ def _extract_request_payload(request) -> dict:
 
 
 
-def _apply_filters(page, selections: dict[str, list[str]]) -> bool:
-    if not selections:
+def _apply_filters(page, filter_preview: list[dict], selections: dict[str, list[str]]) -> bool:
+    if not selections or not filter_preview:
         return False
     applied = False
+    root_selector = (
+        "#plp-srlp-content-wrapper > div > "
+        "div.plp-srlp-filters.hmf-display-none.hmf-display-lg-block.hmf-col.hmf-px-0"
+    )
+    root = page.locator(root_selector)
+    if root.count() == 0:
+        return False
+
+    headers = root.locator(
+        "button[aria-controls], button[aria-expanded], [role='button'][aria-controls], [role='button'][aria-expanded]"
+    )
+
+    def _is_selected(option_locator) -> bool:
+        try:
+            return option_locator.evaluate(
+                """(el) => {
+                    const input = el.shadowRoot?.querySelector('input[type="checkbox"], input[type="radio"]')
+                        || el.querySelector('input[type="checkbox"], input[type="radio"]');
+                    if (input) return !!input.checked;
+                    const aria = el.getAttribute('aria-checked');
+                    if (aria === 'true') return true;
+                    const cls = (el.className || '').toString();
+                    return /selected|checked|active/i.test(cls);
+                }"""
+            )
+        except Exception:
+            return False
+
+    def _is_selected_shop_by_category(value_text: str) -> bool:
+        try:
+            chip_container = page.locator(
+                "#plp-grid > div.filter-chip-slider-container.hmf-display-none.hmf-display-lg-flex."
+                "hmf-justify-content-between.hmf-flex-nowrap.hmf-pl-s.hmf-mb-s.hmf-mt-m > div"
+            )
+            if chip_container.count() == 0:
+                return False
+            chip = chip_container.get_by_text(value_text, exact=True)
+            return chip.count() > 0
+        except Exception:
+            return False
+
+    def _click_option(option_locator) -> None:
+        try:
+            option_locator.click()
+            return
+        except Exception:
+            pass
+        try:
+            option_locator.evaluate(
+                """(el) => {
+                    const root = el.shadowRoot || el;
+                    const target =
+                        root.querySelector('input[type="checkbox"], input[type="radio"]') ||
+                        root.querySelector('label') ||
+                        root.querySelector('button') ||
+                        root.querySelector('a') ||
+                        root.querySelector('span, div') ||
+                        el;
+                    target.click();
+                    if (target.dispatchEvent) {
+                        target.dispatchEvent(new Event('change', { bubbles: true }));
+                    }
+                }"""
+            )
+        except Exception:
+            pass
+
     for facet_name, values in selections.items():
         if not values:
             continue
-        facet_locator = page.get_by_text(facet_name, exact=True).first
-        try:
-            facet_locator.scroll_into_view_if_needed()
-        except Exception:
-            pass
-        container = None
-        try:
-            container = facet_locator.locator("xpath=ancestor::div[1]")
-        except Exception:
-            container = None
-        for value in values:
-            value_locator = None
-            if container is not None and container.count() > 0:
-                value_locator = container.get_by_text(value, exact=True)
-            if value_locator is None or value_locator.count() == 0:
-                value_locator = page.get_by_text(value, exact=True)
+        header = headers.filter(has_text=facet_name).first
+        if header.count() == 0:
+            header = root.get_by_text(facet_name, exact=True).first
+        if header.count() == 0:
+            continue
+        panel_id = header.get_attribute("aria-controls")
+        panel = page.locator(f"#{panel_id}") if panel_id else None
+        if panel is None or panel.count() == 0:
             try:
-                value_locator.first.scroll_into_view_if_needed()
-                value_locator.first.click()
-                applied = True
+                panel = header.locator("xpath=ancestor::div[1]/following-sibling::*[1]")
             except Exception:
+                panel = None
+
+        for value_text in values:
+            option = None
+            if panel is not None and panel.count() > 0:
+                option = panel.locator("plp-components-filter-option").filter(has_text=value_text).first
+                if option.count() == 0:
+                    option = panel.get_by_text(value_text, exact=False).first
+            if option is None or option.count() == 0:
+                option = root.locator("plp-components-filter-option").filter(has_text=value_text).first
+
+            if option is None or option.count() == 0:
                 continue
+
+            print(f"[filters-ui] selecting {facet_name} -> {value_text}")
+            try:
+                option.scroll_into_view_if_needed()
+            except Exception:
+                pass
+            _click_option(option)
+            if facet_name == "Shop by Category":
+                selected_now = _is_selected_shop_by_category(value_text)
+            else:
+                selected_now = _is_selected(option)
+            print(f"[filters-ui] selected={selected_now} {facet_name} -> {value_text}")
+            if not selected_now:
+                try:
+                    container = option.locator("xpath=ancestor::label[1]").first
+                    if container.count() == 0:
+                        container = option.locator("xpath=ancestor::*[self::div or self::button or self::a][1]").first
+                    if container.count() > 0:
+                        container.click()
+                except Exception:
+                    pass
+                if facet_name == "Shop by Category":
+                    selected_now = _is_selected_shop_by_category(value_text)
+                else:
+                    selected_now = _is_selected(option)
+                print(f"[filters-ui] retry selected={selected_now} {facet_name} -> {value_text}")
+            if selected_now:
+                applied = True
+            # Wait for filters/results to refresh before applying the next option.
+            try:
+                page.wait_for_load_state("networkidle", timeout=20000)
+            except Exception:
+                pass
+
     return applied
 
 
@@ -177,6 +280,139 @@ def _apply_size_if_needed(page, size_value: str, default_size: str = "48") -> bo
         option = page.get_by_text(size_value, exact=True)
     option.first.click()
     return True
+
+
+def _extract_filter_headers(page) -> list[str]:
+    headers: list[str] = []
+    try:
+        headers = page.evaluate(
+            """() => {
+                const normalize = (text) => text.replace(/\\s+/g, ' ').trim();
+                const root = document.querySelector(
+                    '#plp-srlp-content-wrapper > div > div.plp-srlp-filters.hmf-display-none.hmf-display-lg-block.hmf-col.hmf-px-0'
+                );
+                if (!root) return [];
+                const seen = new Set();
+                const results = [];
+                const isLikelyHeader = (el) => {
+                    if (!el) return false;
+                    if (el.getAttribute('aria-controls')) return true;
+                    if (el.getAttribute('aria-expanded') !== null) return true;
+                    const className = (el.className || '').toString();
+                    if (/accordion/i.test(className)) return true;
+                    return false;
+                };
+                root.querySelectorAll('button, [role="button"], h2, h3, h4, summary').forEach((el) => {
+                    const text = normalize(el.textContent || '');
+                    if (!text) return;
+                    if (!isLikelyHeader(el)) return;
+                    if (seen.has(text)) return;
+                    seen.add(text);
+                    results.push(text);
+                });
+                return results;
+            }"""
+        )
+    except Exception:
+        headers = []
+    return headers
+
+
+def _expand_all_filter_accordions(page) -> None:
+    try:
+        page.evaluate(
+            """() => {
+                const root = document.querySelector(
+                    '#plp-srlp-content-wrapper > div > div.plp-srlp-filters.hmf-display-none.hmf-display-lg-block.hmf-col.hmf-px-0'
+                );
+                if (!root) return;
+                const candidates = root.querySelectorAll('button, [role="button"], summary');
+                candidates.forEach((el) => {
+                    const expanded = el.getAttribute('aria-expanded');
+                    if (expanded === 'false') {
+                        el.click();
+                    }
+                });
+            }"""
+        )
+    except Exception:
+        return
+
+
+def _extract_filter_preview(page) -> list[dict]:
+    try:
+        return page.evaluate(
+            """() => {
+                const normalize = (text) => text.replace(/\\s+/g, ' ').trim();
+                const splitLabelCount = (text) => {
+                    const match = text.match(/^(.*?)(?:\\s*\\(([^)]*)\\))?$/);
+                    if (!match) return { value: text, count: null };
+                    const value = (match[1] || '').trim();
+                    const countRaw = (match[2] || '').trim();
+                    const count = countRaw ? countRaw : null;
+                    return { value, count };
+                };
+                const root = document.querySelector(
+                    '#plp-srlp-content-wrapper > div > div.plp-srlp-filters.hmf-display-none.hmf-display-lg-block.hmf-col.hmf-px-0'
+                );
+                if (!root) return [];
+                const headers = Array.from(
+                    root.querySelectorAll('button[aria-controls], button[aria-expanded], [role="button"][aria-controls], [role="button"][aria-expanded]')
+                );
+                const results = [];
+                const optionSelectors = [
+                    '#filter-wrapper > div.checkbox-container.hmf-position-relative.hmf-pr-xxs.view-more.ng-star-inserted > plp-components-filter-option',
+                    'plp-components-filter-option',
+                    '[data-testid*="filter-option" i]',
+                    '.checkbox-container label',
+                    '.checkbox-container button',
+                    '.checkbox-container span',
+                ];
+                const blocked = new Set(['View All', 'View All Brands +', 'View More']);
+
+                const collectOptions = (container, headerText) => {
+                    if (!container) return [];
+                    const options = [];
+                    const seen = new Set();
+                    for (const selector of optionSelectors) {
+                        const candidates = container.querySelectorAll(selector);
+                        for (const el of candidates) {
+                            const text = normalize(el.textContent || '');
+                            if (!text) continue;
+                            if (text === headerText) continue;
+                            if (blocked.has(text)) continue;
+                            const parsed = splitLabelCount(text);
+                            const key = parsed.value || text;
+                            if (seen.has(key)) continue;
+                            seen.add(key);
+                            options.push({ value: parsed.value || text, count: parsed.count });
+                            if (options.length >= 3) return options;
+                        }
+                    }
+                    return options;
+                };
+
+                for (const header of headers) {
+                    const name = normalize(header.textContent || '');
+                    if (!name) continue;
+                    const panelId = header.getAttribute('aria-controls');
+                    let panel = panelId ? document.getElementById(panelId) : null;
+                    if (!panel) {
+                        const parent = header.closest('div');
+                        panel = parent ? parent.nextElementSibling : null;
+                    }
+                    let options = collectOptions(panel, name);
+                    if (!options.length) {
+                        const headerParent = header.closest('div');
+                        options = collectOptions(headerParent, name);
+                    }
+                    results.push({ name, values: options });
+                }
+                return results;
+            }"""
+        )
+    except Exception:
+        return []
 
 
 def _set_sort_value(page, sort_value: str) -> str | None:
@@ -273,6 +509,12 @@ def run_search(
             captured_payloads.append(payload)
 
         page.on("request", handle_request)
+        page.on(
+            "console",
+            lambda msg: print(f"[browser] {msg.type}: {msg.text}")
+            if msg.text.startswith("[filters-ui]")
+            else None,
+        )
         needs_size = bool(size_value and size_value != "48")
         page.goto(url, wait_until="domcontentloaded")
         if browse_path:
@@ -318,13 +560,22 @@ def run_search(
 
         filters_to_apply: dict[str, list[str]] | None = None
         if apply_filters:
-            filters_to_apply = show_filters_modal([])
+            filter_preview: list[dict] = []
+            if search_type in {"Search", "Browse"}:
+                _expand_all_filter_accordions(page)
+                filter_preview = _extract_filter_preview(page)
+                # Filters DOM snapshot and header txt disabled.
+            filters_to_apply = show_filters_modal(filter_preview)
+            print(f"[modal filtros] apply_filters={apply_filters} selections={filters_to_apply}")
+            if filters_to_apply is None:
+                browser.close()
+                return SearchResult(payload_paths=[])
 
         if needs_sort or needs_size or apply_filters:
             if needs_size:
                 _apply_size_if_needed(page, size_value=size_value)
             if apply_filters and filters_to_apply:
-                _apply_filters(page, filters_to_apply)
+                _apply_filters(page, filter_preview, filters_to_apply)
             captured_payloads.clear()
             # Capture immediately after the last parameter is applied (no load wait).
             capture_enabled = True
