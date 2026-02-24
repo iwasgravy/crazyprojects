@@ -1,0 +1,341 @@
+{
+  "url": "https://api-search.dickssportinggoods.com/prodauth/ml/v1/events",
+  "method": "PUT",
+  "query_params": {},
+  "payload": {
+    "channel": "web",
+    "date": "2026-02-06",
+    "result": {
+      "facets": [
+        {
+          "facet": "X_BRAND",
+          "values": [
+            {
+              "value": "ActionHeat",
+              "count": 1
+            },
+            {
+              "value": "BEARPAW",
+              "count": 2
+            },
+            {
+              "value": "Birkenstock",
+              "count": 1
+            },
+            {
+              "value": "Bombas",
+              "count": 2
+            },
+            {
+              "value": "Cobian",
+              "count": 3
+            },
+            {
+              "value": "Crocs",
+              "count": 1
+            },
+            {
+              "value": "DICK'S Sporting Goods",
+              "count": 2
+            },
+            {
+              "value": "Hey Dude",
+              "count": 1
+            },
+            {
+              "value": "Merrell",
+              "count": 1
+            },
+            {
+              "value": "Minnetonka",
+              "count": 14
+            },
+            {
+              "value": "OluKai",
+              "count": 6
+            },
+            {
+              "value": "SOREL",
+              "count": 4
+            },
+            {
+              "value": "Staheekum",
+              "count": 1
+            },
+            {
+              "value": "Teva",
+              "count": 1
+            },
+            {
+              "value": "The North Face",
+              "count": 3
+            },
+            {
+              "value": "UGG",
+              "count": 11
+            }
+          ]
+        },
+        {
+          "facet": "5213",
+          "values": [
+            {
+              "value": "4.0",
+              "count": 1
+            },
+            {
+              "value": "5.0",
+              "count": 23
+            },
+            {
+              "value": "5.5",
+              "count": 2
+            },
+            {
+              "value": "6.0",
+              "count": 35
+            },
+            {
+              "value": "6.5",
+              "count": 2
+            },
+            {
+              "value": "7.0",
+              "count": 37
+            },
+            {
+              "value": "7.5",
+              "count": 2
+            },
+            {
+              "value": "8.0",
+              "count": 33
+            },
+            {
+              "value": "8.5",
+              "count": 2
+            },
+            {
+              "value": "9.0",
+              "count": 34
+            },
+            {
+              "value": "9.5",
+              "count": 2
+            },
+            {
+              "value": "10.0",
+              "count": 34
+            },
+            {
+              "value": "10.5",
+              "count": 2
+            },
+            {
+              "value": "11.0",
+              "count": 30
+            },
+            {
+              "value": "12.0",
+              "count": 3
+            },
+            {
+              "value": "13.0",
+              "count": 2
+            },
+            {
+              "value": "14.0",
+              "count": 1
+            },
+            {
+              "value": "15.0",
+              "count": 1
+            },
+            {
+              "value": "S",
+              "count": 1
+            },
+            {
+              "value": "M",
+              "count": 2
+            },
+            {
+              "value": "L",
+              "count": 3
+            },
+            {
+              "value": "XL",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "facet": "4285",
+          "values": [
+            {
+              "value": "Casual",
+              "count": 52
+            },
+            {
+              "value": "Fan Gear",
+              "count": 1
+            },
+            {
+              "value": "Winter Recreation",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "facet": "3232",
+          "values": [
+            {
+              "value": "Brown",
+              "count": 17
+            },
+            {
+              "value": "Gray",
+              "count": 17
+            },
+            {
+              "value": "Black",
+              "count": 16
+            },
+            {
+              "value": "Tan",
+              "count": 15
+            },
+            {
+              "value": "Multi",
+              "count": 12
+            },
+            {
+              "value": "White",
+              "count": 11
+            },
+            {
+              "value": "Blue",
+              "count": 8
+            },
+            {
+              "value": "Pink",
+              "count": 7
+            },
+            {
+              "value": "Green",
+              "count": 4
+            },
+            {
+              "value": "Red",
+              "count": 4
+            },
+            {
+              "value": "Orange",
+              "count": 2
+            },
+            {
+              "value": "Yellow",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "facet": "5004",
+          "values": [
+            {
+              "value": "Sale",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "facet": "dickssportinggoodsofferprice",
+          "values": [
+            {
+              "value": "25-50",
+              "count": 8
+            },
+            {
+              "value": "50-100",
+              "count": 30
+            },
+            {
+              "value": "100-150",
+              "count": 17
+            }
+          ]
+        },
+        {
+          "facet": "X_BazaarVoice_ratings_DSG",
+          "values": [
+            {
+              "value": "5",
+              "count": 8
+            },
+            {
+              "value": "4+",
+              "count": 36
+            },
+            {
+              "value": "3+",
+              "count": 38
+            },
+            {
+              "value": "2+",
+              "count": 38
+            },
+            {
+              "value": "1+",
+              "count": 39
+            }
+          ]
+        }
+      ],
+      "flags": {
+        "mlBypass": false,
+        "mlGroup": "",
+        "mlRank": false,
+        "mlRewrite": false,
+        "mlSpelling": false
+      },
+      "items": [
+        {
+          "id": "25CROUCASUCLSSCCZZBFD",
+          "num": 2,
+          "type": "SP"
+        },
+        {
+          "id": "24AWPWWNDYSLPPRLGFOT",
+          "num": 7,
+          "type": "SP"
+        }
+      ],
+      "took": 0,
+      "total": 54,
+      "type": null
+    },
+    "search": {
+      "category": "12301_1809553",
+      "filters": [],
+      "page": 0,
+      "size": 48,
+      "sort": 5,
+      "term": null,
+      "type": "PLP"
+    },
+    "source": "/v2/search",
+    "store": "DSG",
+    "time": 1770411927489,
+    "track": {
+      "AdobeMCVID": "19159709457138529942550319797212984661",
+      "CustomerKey": "",
+      "DeviceID": "",
+      "Loyalty": "",
+      "Webstore": ""
+    },
+    "type": "SPL",
+    "id": "eebb2378-657d-48e9-b902-8e9148a42875",
+    "parentId": "8f352329-0be9-4b9c-ba44-8e82959bd9ec"
+  },
+  "raw_payload": null
+}

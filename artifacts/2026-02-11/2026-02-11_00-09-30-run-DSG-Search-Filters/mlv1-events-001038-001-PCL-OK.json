@@ -1,0 +1,859 @@
+{
+  "url": "https://api-search.dickssportinggoods.com/prodauth/ml/v1/events",
+  "method": "PUT",
+  "query_params": {},
+  "payload": {
+    "channel": "web",
+    "date": "2026-02-11",
+    "result": {
+      "facets": [
+        {
+          "facet": "facetCatgroup",
+          "values": [
+            {
+              "value": "12301_201051/12301_201093",
+              "count": 505
+            },
+            {
+              "value": "12301_201051/12301_201811",
+              "count": 12
+            },
+            {
+              "value": "12301_201051/12301_201447",
+              "count": 9
+            },
+            {
+              "value": "12301_201051/12301_201753",
+              "count": 8
+            },
+            {
+              "value": "12301_201051/12301_201847",
+              "count": 7
+            },
+            {
+              "value": "12301_201051/12301_201898",
+              "count": 6
+            },
+            {
+              "value": "12301_201051/12301_201954",
+              "count": 6
+            },
+            {
+              "value": "12301_201051/12301_201917",
+              "count": 5
+            },
+            {
+              "value": "12301_201051/12301_201535",
+              "count": 3
+            },
+            {
+              "value": "12301_201051/12301_202030",
+              "count": 3
+            },
+            {
+              "value": "12301_201051/12301_201251",
+              "count": 2
+            },
+            {
+              "value": "12301_201051/12301_201343",
+              "count": 2
+            },
+            {
+              "value": "12301_201051/12301_202015",
+              "count": 2
+            },
+            {
+              "value": "12301_201051/12301_201052",
+              "count": 1
+            },
+            {
+              "value": "12301_201051/12301_201154",
+              "count": 1
+            },
+            {
+              "value": "12301_201051/12301_201247",
+              "count": 1
+            },
+            {
+              "value": "12301_201051/12301_201329",
+              "count": 1
+            },
+            {
+              "value": "12301_201051/12301_201478",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "facet": "5495",
+          "values": [
+            {
+              "value": "Men's",
+              "count": 511
+            },
+            {
+              "value": "Women's",
+              "count": 478
+            },
+            {
+              "value": "Boys'",
+              "count": 267
+            },
+            {
+              "value": "Girls'",
+              "count": 221
+            },
+            {
+              "value": "Unisex",
+              "count": 386
+            }
+          ]
+        },
+        {
+          "facet": "X_BRAND",
+          "values": [
+            {
+              "value": "3N2",
+              "count": 1
+            },
+            {
+              "value": "adidas",
+              "count": 58
+            },
+            {
+              "value": "ANTA",
+              "count": 3
+            },
+            {
+              "value": "Bucketsquad",
+              "count": 4
+            },
+            {
+              "value": "CHAMPRO Sports",
+              "count": 1
+            },
+            {
+              "value": "Converse",
+              "count": 3
+            },
+            {
+              "value": "Crossover Culture",
+              "count": 1
+            },
+            {
+              "value": "DICK'S Sporting Goods",
+              "count": 1
+            },
+            {
+              "value": "DSG",
+              "count": 5
+            },
+            {
+              "value": "Everlast",
+              "count": 1
+            },
+            {
+              "value": "GOAT USA",
+              "count": 4
+            },
+            {
+              "value": "Harrow Sports",
+              "count": 2
+            },
+            {
+              "value": "Jordan",
+              "count": 109
+            },
+            {
+              "value": "McDavid",
+              "count": 9
+            },
+            {
+              "value": "New Balance",
+              "count": 9
+            },
+            {
+              "value": "Nike",
+              "count": 220
+            },
+            {
+              "value": "PUMA",
+              "count": 36
+            },
+            {
+              "value": "Reebok",
+              "count": 11
+            },
+            {
+              "value": "Under Armour",
+              "count": 32
+            },
+            {
+              "value": "Wilson",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "facet": "5382",
+          "values": [
+            {
+              "value": "Athletic & Sneakers",
+              "count": 332
+            },
+            {
+              "value": "Shirts",
+              "count": 51
+            },
+            {
+              "value": "Shorts",
+              "count": 42
+            },
+            {
+              "value": "Sweatshirts",
+              "count": 23
+            },
+            {
+              "value": "Pants",
+              "count": 19
+            },
+            {
+              "value": "Headbands",
+              "count": 13
+            },
+            {
+              "value": "Socks",
+              "count": 11
+            },
+            {
+              "value": "Athletic Sleeves",
+              "count": 10
+            },
+            {
+              "value": "Jerseys",
+              "count": 3
+            },
+            {
+              "value": "Backpacks",
+              "count": 2
+            },
+            {
+              "value": "Jackets",
+              "count": 2
+            },
+            {
+              "value": "Duffle Bags",
+              "count": 1
+            },
+            {
+              "value": "Mouthguards",
+              "count": 1
+            },
+            {
+              "value": "Sack Packs",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "facet": "4285",
+          "values": [
+            {
+              "value": "Baseball",
+              "count": 7
+            },
+            {
+              "value": "Basketball",
+              "count": 511
+            },
+            {
+              "value": "Boxing",
+              "count": 1
+            },
+            {
+              "value": "Casual",
+              "count": 20
+            },
+            {
+              "value": "Cheerleading",
+              "count": 1
+            },
+            {
+              "value": "Exercise & Fitness",
+              "count": 26
+            },
+            {
+              "value": "Fan Gear",
+              "count": 3
+            },
+            {
+              "value": "Field Hockey",
+              "count": 3
+            },
+            {
+              "value": "Football",
+              "count": 9
+            },
+            {
+              "value": "Golf",
+              "count": 1
+            },
+            {
+              "value": "Hockey",
+              "count": 2
+            },
+            {
+              "value": "Lacrosse",
+              "count": 8
+            },
+            {
+              "value": "Pickleball",
+              "count": 7
+            },
+            {
+              "value": "Racquetball",
+              "count": 2
+            },
+            {
+              "value": "Rugby",
+              "count": 1
+            },
+            {
+              "value": "Running",
+              "count": 7
+            },
+            {
+              "value": "Soccer",
+              "count": 9
+            },
+            {
+              "value": "Softball",
+              "count": 1
+            },
+            {
+              "value": "Sports Accessories",
+              "count": 14
+            },
+            {
+              "value": "Squash",
+              "count": 2
+            },
+            {
+              "value": "Tennis",
+              "count": 5
+            },
+            {
+              "value": "Track & Field",
+              "count": 1
+            },
+            {
+              "value": "Volleyball",
+              "count": 2
+            },
+            {
+              "value": "Wrestling",
+              "count": 2
+            },
+            {
+              "value": "Yoga",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "facet": "5212",
+          "values": [
+            {
+              "value": "3.5",
+              "count": 12
+            },
+            {
+              "value": "4.0",
+              "count": 13
+            },
+            {
+              "value": "4.5",
+              "count": 61
+            },
+            {
+              "value": "5.0",
+              "count": 65
+            },
+            {
+              "value": "5.5",
+              "count": 59
+            },
+            {
+              "value": "6.0",
+              "count": 70
+            },
+            {
+              "value": "6.5",
+              "count": 63
+            },
+            {
+              "value": "7.0",
+              "count": 79
+            },
+            {
+              "value": "7.5",
+              "count": 255
+            },
+            {
+              "value": "8.0",
+              "count": 269
+            },
+            {
+              "value": "8.5",
+              "count": 265
+            },
+            {
+              "value": "9.0",
+              "count": 236
+            },
+            {
+              "value": "9.5",
+              "count": 277
+            },
+            {
+              "value": "10.0",
+              "count": 260
+            },
+            {
+              "value": "10.5",
+              "count": 266
+            },
+            {
+              "value": "11.0",
+              "count": 249
+            },
+            {
+              "value": "11.5",
+              "count": 242
+            },
+            {
+              "value": "12.0",
+              "count": 235
+            },
+            {
+              "value": "12.5",
+              "count": 35
+            },
+            {
+              "value": "13.0",
+              "count": 231
+            },
+            {
+              "value": "13.5",
+              "count": 13
+            },
+            {
+              "value": "14.0",
+              "count": 206
+            },
+            {
+              "value": "14.5",
+              "count": 1
+            },
+            {
+              "value": "15.0",
+              "count": 21
+            },
+            {
+              "value": "16.0",
+              "count": 3
+            },
+            {
+              "value": "17.0",
+              "count": 1
+            },
+            {
+              "value": "19.0",
+              "count": 28
+            }
+          ]
+        },
+        {
+          "facet": "5213",
+          "values": [
+            {
+              "value": "5.0",
+              "count": 12
+            },
+            {
+              "value": "5.5",
+              "count": 13
+            },
+            {
+              "value": "6.0",
+              "count": 64
+            },
+            {
+              "value": "6.5",
+              "count": 63
+            },
+            {
+              "value": "7.0",
+              "count": 65
+            },
+            {
+              "value": "7.5",
+              "count": 71
+            },
+            {
+              "value": "8.0",
+              "count": 70
+            },
+            {
+              "value": "8.5",
+              "count": 98
+            },
+            {
+              "value": "9.0",
+              "count": 257
+            },
+            {
+              "value": "9.5",
+              "count": 269
+            },
+            {
+              "value": "10.0",
+              "count": 266
+            },
+            {
+              "value": "10.5",
+              "count": 263
+            },
+            {
+              "value": "11.0",
+              "count": 277
+            },
+            {
+              "value": "11.5",
+              "count": 262
+            },
+            {
+              "value": "12.0",
+              "count": 264
+            },
+            {
+              "value": "12.5",
+              "count": 246
+            },
+            {
+              "value": "13.0",
+              "count": 244
+            },
+            {
+              "value": "13.5",
+              "count": 214
+            },
+            {
+              "value": "14.0",
+              "count": 53
+            },
+            {
+              "value": "14.5",
+              "count": 208
+            },
+            {
+              "value": "15.0",
+              "count": 34
+            },
+            {
+              "value": "15.5",
+              "count": 176
+            },
+            {
+              "value": "16.0",
+              "count": 10
+            },
+            {
+              "value": "16.5",
+              "count": 11
+            },
+            {
+              "value": "17.5",
+              "count": 3
+            },
+            {
+              "value": "18.5",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "facet": "3232",
+          "values": [
+            {
+              "value": "Black",
+              "count": 206
+            },
+            {
+              "value": "White",
+              "count": 135
+            },
+            {
+              "value": "Gray",
+              "count": 102
+            },
+            {
+              "value": "Blue",
+              "count": 82
+            },
+            {
+              "value": "Red",
+              "count": 61
+            },
+            {
+              "value": "Multi",
+              "count": 37
+            },
+            {
+              "value": "Pink",
+              "count": 32
+            },
+            {
+              "value": "Green",
+              "count": 31
+            },
+            {
+              "value": "Orange",
+              "count": 22
+            },
+            {
+              "value": "Purple",
+              "count": 21
+            },
+            {
+              "value": "Brown",
+              "count": 12
+            },
+            {
+              "value": "Yellow",
+              "count": 9
+            },
+            {
+              "value": "Tan",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "facet": "299",
+          "values": [
+            {
+              "value": "XS",
+              "count": 16
+            },
+            {
+              "value": "S",
+              "count": 111
+            },
+            {
+              "value": "M",
+              "count": 113
+            },
+            {
+              "value": "L",
+              "count": 113
+            },
+            {
+              "value": "XL",
+              "count": 104
+            },
+            {
+              "value": "XXL",
+              "count": 98
+            },
+            {
+              "value": "XXXL",
+              "count": 9
+            },
+            {
+              "value": "3XL",
+              "count": 13
+            },
+            {
+              "value": "4XL",
+              "count": 6
+            },
+            {
+              "value": "S/M",
+              "count": 3
+            },
+            {
+              "value": "L/XL",
+              "count": 3
+            },
+            {
+              "value": "XXLS",
+              "count": 1
+            },
+            {
+              "value": "ST",
+              "count": 4
+            },
+            {
+              "value": "MT",
+              "count": 2
+            },
+            {
+              "value": "LT",
+              "count": 7
+            },
+            {
+              "value": "XLT",
+              "count": 7
+            },
+            {
+              "value": "2XT",
+              "count": 5
+            },
+            {
+              "value": "3XT",
+              "count": 5
+            },
+            {
+              "value": "4XT",
+              "count": 4
+            },
+            {
+              "value": "2XLT",
+              "count": 2
+            },
+            {
+              "value": "3XLT",
+              "count": 1
+            },
+            {
+              "value": "XXLT",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "facet": "5004",
+          "values": [
+            {
+              "value": "Sale",
+              "count": 190
+            }
+          ]
+        },
+        {
+          "facet": "dickssportinggoodsofferprice",
+          "values": [
+            {
+              "value": "*-25",
+              "count": 32
+            },
+            {
+              "value": "25-50",
+              "count": 85
+            },
+            {
+              "value": "50-100",
+              "count": 195
+            },
+            {
+              "value": "100-150",
+              "count": 156
+            },
+            {
+              "value": "150-250",
+              "count": 60
+            }
+          ]
+        },
+        {
+          "facet": "X_BazaarVoice_ratings_DSG",
+          "values": [
+            {
+              "value": "5",
+              "count": 84
+            },
+            {
+              "value": "4+",
+              "count": 348
+            },
+            {
+              "value": "3+",
+              "count": 381
+            },
+            {
+              "value": "2+",
+              "count": 388
+            },
+            {
+              "value": "1+",
+              "count": 391
+            }
+          ]
+        }
+      ],
+      "flags": {
+        "mlBypass": false,
+        "mlGroup": "",
+        "mlRank": false,
+        "mlRewrite": false,
+        "mlSpelling": false
+      },
+      "items": [
+        {
+          "id": "620f0dc468392026-01-26T02:28:05-9",
+          "num": 9,
+          "type": "PCS"
+        },
+        {
+          "id": "620f0dc468392026-01-26T02:28:05-16",
+          "num": 16,
+          "type": "PCS"
+        },
+        {
+          "id": "620f0dc468392026-01-26T02:28:05-21",
+          "num": 21,
+          "type": "PCS"
+        }
+      ],
+      "took": 0,
+      "total": 511,
+      "type": "NRM"
+    },
+    "search": {
+      "filters": [
+        {
+          "facet": "5495",
+          "values": [
+            "Men's"
+          ]
+        },
+        {
+          "facet": "facetCatgroup",
+          "values": [
+            "12301_201051"
+          ]
+        }
+      ],
+      "page": 0,
+      "size": 48,
+      "sort": 0,
+      "term": "basketball",
+      "type": "SRLP"
+    },
+    "source": "/v2/search",
+    "store": "DSG",
+    "time": 1770786623985,
+    "track": {
+      "AdobeMCVID": "86579006717557042680351279857653586318",
+      "CustomerKey": "",
+      "DeviceID": "",
+      "Loyalty": "",
+      "Webstore": ""
+    },
+    "type": "PCL",
+    "id": "c444740b-345f-4e47-b25e-004344eb54c6",
+    "parentId": "c72dbbff-c517-48b9-9aff-109ccfe3c978"
+  },
+  "raw_payload": null
+}

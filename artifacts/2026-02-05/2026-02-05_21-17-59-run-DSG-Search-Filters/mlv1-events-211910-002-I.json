@@ -1,0 +1,93 @@
+{
+  "url": "https://api-search.dickssportinggoods.com/prodauth/ml/v1/events",
+  "method": "PUT",
+  "query_params": {},
+  "payload": {
+    "parentId": "1ef90fd3-cf32-48ab-8d72-82ef86cde348",
+    "channel": "web",
+    "id": "4133cda7-028c-49cd-8d1d-28aaf6092009",
+    "result": {
+      "facets": [
+        {
+          "facet": "5495",
+          "values": [
+            {
+              "count": 3633,
+              "value": "Men's"
+            }
+          ]
+        },
+        {
+          "facet": "facetCatgroup",
+          "values": [
+            {
+              "count": 3633,
+              "value": "12301_202102"
+            }
+          ]
+        }
+      ],
+      "flags": {
+        "mlBypass": false,
+        "mlGroup": "",
+        "mlRank": false,
+        "mlRewrite": false,
+        "mlSpelling": false
+      },
+      "items": [
+        {
+          "id": "25NIKMRVLTN8LTSLVRNN",
+          "num": 1,
+          "type": "P"
+        },
+        {
+          "id": "23NWBW530WHTGRNXXFTW",
+          "num": 2,
+          "type": "P"
+        },
+        {
+          "id": "24FHQMBND9DRZZLDWMNS",
+          "num": 3,
+          "type": "P"
+        }
+      ],
+      "took": 0,
+      "total": 3,
+      "type": "NRM"
+    },
+    "store": "DSG",
+    "track": {
+      "AdobeMCVID": "25123813845753738564241705491322844694",
+      "CustomerKey": "",
+      "DeviceID": "",
+      "Loyalty": "",
+      "Webstore": ""
+    },
+    "type": "I",
+    "date": "2026-02-05",
+    "search": {
+      "filters": [
+        {
+          "facet": "5495",
+          "values": [
+            "Men's"
+          ]
+        },
+        {
+          "facet": "facetCatgroup",
+          "values": [
+            "12301_202102"
+          ]
+        }
+      ],
+      "page": 0,
+      "size": 48,
+      "sort": 0,
+      "term": "shoes",
+      "type": "SRLP"
+    },
+    "source": "/v2/search",
+    "time": 1770344336494
+  },
+  "raw_payload": null
+}

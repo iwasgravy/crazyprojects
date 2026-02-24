@@ -1,0 +1,61 @@
+{
+  "url": "https://api-search.dickssportinggoods.com/prodauth/ml/v1/events",
+  "method": "PUT",
+  "query_params": {},
+  "payload": {
+    "parentId": "a63a2af3-64a1-40fc-9cdd-c24d82783a17",
+    "channel": "web",
+    "id": "aee7fae3-26e0-49ee-bf71-9f6fb11c62d7",
+    "result": {
+      "facets": [],
+      "flags": {
+        "mlBypass": false,
+        "mlGroup": "",
+        "mlRank": false,
+        "mlRewrite": false,
+        "mlSpelling": false
+      },
+      "items": [
+        {
+          "id": "24XPYUTRVLR40ZPRMHYD",
+          "num": 1,
+          "type": "P"
+        },
+        {
+          "id": "24STAU30ZQNCHRPRTHYD",
+          "num": 2,
+          "type": "P"
+        },
+        {
+          "id": "24STAU40ZQNCHRPRTHYD",
+          "num": 3,
+          "type": "P"
+        }
+      ],
+      "took": 0,
+      "total": 3,
+      "type": "NRM"
+    },
+    "store": "DSG",
+    "track": {
+      "AdobeMCVID": "79067738221663582510577538832649243426",
+      "CustomerKey": "",
+      "DeviceID": "",
+      "Loyalty": "",
+      "Webstore": ""
+    },
+    "type": "I",
+    "date": "2026-02-10",
+    "search": {
+      "filters": [],
+      "page": 0,
+      "size": 48,
+      "sort": 0,
+      "term": "tumbler",
+      "type": "SRLP"
+    },
+    "source": "/v2/search",
+    "time": 1770776544740
+  },
+  "raw_payload": null
+}

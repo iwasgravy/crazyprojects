@@ -1,0 +1,61 @@
+{
+  "url": "https://api-search.dickssportinggoods.com/prodauth/ml/v1/events",
+  "method": "PUT",
+  "query_params": {},
+  "payload": {
+    "parentId": "76d5309b-83d7-462d-80f0-759449011cc5",
+    "channel": "web",
+    "id": "fa83f02f-06eb-457a-ad03-cbe5770a7cf7",
+    "result": {
+      "facets": [],
+      "flags": {
+        "mlBypass": false,
+        "mlGroup": "",
+        "mlRank": false,
+        "mlRewrite": false,
+        "mlSpelling": false
+      },
+      "items": [
+        {
+          "id": "25JORABASKRJRDN4RTZYI",
+          "num": 1,
+          "type": "P"
+        },
+        {
+          "id": "25MAZMCLDSWFT4LLYMNS",
+          "num": 2,
+          "type": "SP"
+        },
+        {
+          "id": "21NWBW327WHTGRYXXFTW",
+          "num": 3,
+          "type": "P"
+        }
+      ],
+      "took": 0,
+      "total": 3,
+      "type": "NRM"
+    },
+    "store": "DSG",
+    "track": {
+      "AdobeMCVID": "91151607283397639823998886579625469879",
+      "CustomerKey": "",
+      "DeviceID": "",
+      "Loyalty": "",
+      "Webstore": ""
+    },
+    "type": "I",
+    "date": "2026-02-17",
+    "search": {
+      "filters": [],
+      "page": 0,
+      "size": 48,
+      "sort": 0,
+      "term": "shoes",
+      "type": "SRLP"
+    },
+    "source": "/v2/search",
+    "time": 1771358767268
+  },
+  "raw_payload": null
+}

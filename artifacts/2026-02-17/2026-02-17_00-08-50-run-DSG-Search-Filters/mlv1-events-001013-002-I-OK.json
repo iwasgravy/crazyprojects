@@ -1,0 +1,78 @@
+{
+  "url": "https://api-search.dickssportinggoods.com/prodauth/ml/v1/events",
+  "method": "PUT",
+  "query_params": {},
+  "payload": {
+    "parentId": "9d4f9ff9-2c61-4434-9e51-191131e035ad",
+    "channel": "web",
+    "id": "7fd641eb-293b-4bb3-8f2f-6a40bf3338a7",
+    "result": {
+      "facets": [
+        {
+          "facet": "facetCatgroup",
+          "values": [
+            {
+              "count": 6334,
+              "value": "12301_202102"
+            }
+          ]
+        }
+      ],
+      "flags": {
+        "mlBypass": false,
+        "mlGroup": "",
+        "mlRank": false,
+        "mlRewrite": false,
+        "mlSpelling": false
+      },
+      "items": [
+        {
+          "id": "24MAZWCLDNVWHTWHTFTW",
+          "num": 1,
+          "type": "P"
+        },
+        {
+          "id": "21NWBW327WHTGRYXXFTW",
+          "num": 2,
+          "type": "P"
+        },
+        {
+          "id": "25JORABASKRJRDN4RTZYI",
+          "num": 3,
+          "type": "P"
+        }
+      ],
+      "took": 0,
+      "total": 3,
+      "type": "NRM"
+    },
+    "store": "DSG",
+    "track": {
+      "AdobeMCVID": "27232480078126351132949200394344983310",
+      "CustomerKey": "",
+      "DeviceID": "",
+      "Loyalty": "",
+      "Webstore": ""
+    },
+    "type": "I",
+    "date": "2026-02-17",
+    "search": {
+      "filters": [
+        {
+          "facet": "facetCatgroup",
+          "values": [
+            "12301_202102"
+          ]
+        }
+      ],
+      "page": 0,
+      "size": 48,
+      "sort": 0,
+      "term": "shoes",
+      "type": "SRLP"
+    },
+    "source": "/v2/search",
+    "time": 1771304963924
+  },
+  "raw_payload": null
+}

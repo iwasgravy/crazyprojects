@@ -1,0 +1,77 @@
+{
+  "url": "https://api-search.dickssportinggoods.com/prodauth/ml/v1/events",
+  "method": "PUT",
+  "query_params": {},
+  "payload": {
+    "parentId": "2ff9c616-7bea-40a8-aad9-2f0da7089cc8",
+    "channel": "web",
+    "id": "fe984020-f3a5-4134-956f-510491635043",
+    "result": {
+      "facets": [],
+      "flags": {
+        "mlBypass": false,
+        "mlGroup": "",
+        "mlRank": false,
+        "mlRewrite": false,
+        "mlSpelling": false
+      },
+      "items": [
+        {
+          "id": "25NIKABASKNKGTCTYBHZM",
+          "num": 1,
+          "type": "PP"
+        },
+        {
+          "id": "25JORABASKLK5VNMXXIJY",
+          "num": 2,
+          "type": "PP"
+        },
+        {
+          "id": "25NIKALBRNXXSTCKNMNK",
+          "num": 3,
+          "type": "PP"
+        },
+        {
+          "id": "25NIKABASKJ3PFLXXXUAW",
+          "num": 4,
+          "type": "PP"
+        },
+        {
+          "id": "25NIKABASKKBXMLWFRSPG",
+          "num": 5,
+          "type": "PP"
+        },
+        {
+          "id": "25NIKABASKSBRN3SHTVZS",
+          "num": 6,
+          "type": "PP"
+        }
+      ],
+      "took": 0,
+      "total": 6,
+      "type": null
+    },
+    "store": "DSG",
+    "track": {
+      "AdobeMCVID": "00416501616793590900822198969047437180",
+      "CustomerKey": "",
+      "DeviceID": "",
+      "Loyalty": "",
+      "Webstore": ""
+    },
+    "type": "I",
+    "date": "2026-02-10",
+    "search": {
+      "category": "12301_260568",
+      "filters": [],
+      "page": 0,
+      "size": 48,
+      "sort": 5,
+      "term": null,
+      "type": "PLP"
+    },
+    "source": "/v2/search",
+    "time": 1770774455392
+  },
+  "raw_payload": null
+}

@@ -1,0 +1,108 @@
+{
+  "url": "https://api-search.dickssportinggoods.com/prodauth/ml/v1/events",
+  "method": "PUT",
+  "query_params": {},
+  "payload": {
+    "parentId": "97c5ce3c-f32d-4b00-898a-7a9775767e02",
+    "channel": "web",
+    "id": "ba436753-9618-4e7b-b97b-8a6aba8f0658",
+    "result": {
+      "facets": [
+        {
+          "facet": "3232",
+          "values": [
+            {
+              "count": 25,
+              "value": "Black"
+            }
+          ]
+        },
+        {
+          "facet": "5495",
+          "values": [
+            {
+              "count": 25,
+              "value": "Men's"
+            }
+          ]
+        },
+        {
+          "facet": "dickssportinggoodsofferprice",
+          "values": [
+            {
+              "count": 25,
+              "value": "*-25"
+            }
+          ]
+        }
+      ],
+      "flags": {
+        "mlBypass": false,
+        "mlGroup": "",
+        "mlRank": false,
+        "mlRewrite": false,
+        "mlSpelling": false
+      },
+      "items": [
+        {
+          "id": "23LOTASTDGFGBLKGRCLT",
+          "num": 1,
+          "type": "P"
+        },
+        {
+          "id": "24LOTMMRG400LRWHTSOM",
+          "num": 2,
+          "type": "P"
+        },
+        {
+          "id": "24UARMYRDMTTP30BLCLT",
+          "num": 3,
+          "type": "P"
+        }
+      ],
+      "took": 0,
+      "total": 3,
+      "type": "NRM"
+    },
+    "store": "DSG",
+    "track": {
+      "AdobeMCVID": "24063528288342094110528932271591697272",
+      "CustomerKey": "",
+      "DeviceID": "",
+      "Loyalty": "",
+      "Webstore": ""
+    },
+    "type": "I",
+    "date": "2026-02-05",
+    "search": {
+      "filters": [
+        {
+          "facet": "3232",
+          "values": [
+            "Black"
+          ]
+        },
+        {
+          "facet": "5495",
+          "values": [
+            "Men's"
+          ]
+        },
+        {
+          "facet": "dickssportinggoodsofferprice",
+          "values": [
+            "*-25"
+          ]
+        }
+      ],
+      "page": 0,
+      "size": 48,
+      "sort": 0,
+      "term": "shoes",
+      "type": "SRLP"
+    },
+    "source": "/v2/search",
+    "time": 1770343614608
+  },
+  "raw_payload": null
+}

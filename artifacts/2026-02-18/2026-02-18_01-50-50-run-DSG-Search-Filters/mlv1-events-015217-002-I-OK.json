@@ -1,0 +1,93 @@
+{
+  "url": "https://api-search.dickssportinggoods.com/prodauth/ml/v1/events",
+  "method": "PUT",
+  "query_params": {},
+  "payload": {
+    "parentId": "c4fcfc27-15f7-476a-99ab-bee1aeb4a12e",
+    "channel": "web",
+    "id": "4c02ca9f-e355-4f7a-847b-4e9a2c1dbc56",
+    "result": {
+      "facets": [
+        {
+          "facet": "5495",
+          "values": [
+            {
+              "count": 383,
+              "value": "Men's"
+            }
+          ]
+        },
+        {
+          "facet": "X_BRAND",
+          "values": [
+            {
+              "count": 383,
+              "value": "Nike"
+            }
+          ]
+        }
+      ],
+      "flags": {
+        "mlBypass": false,
+        "mlGroup": "",
+        "mlRank": false,
+        "mlRewrite": false,
+        "mlSpelling": false
+      },
+      "items": [
+        {
+          "id": "25NIKABASKJ3LXSWXXYVO",
+          "num": 1,
+          "type": "P"
+        },
+        {
+          "id": "25NIKMRUNNVMRPRMMLVXO",
+          "num": 2,
+          "type": "P"
+        },
+        {
+          "id": "16NIKMRFRC1GRYWHTLFS",
+          "num": 3,
+          "type": "P"
+        }
+      ],
+      "took": 0,
+      "total": 3,
+      "type": "NRM"
+    },
+    "store": "DSG",
+    "track": {
+      "AdobeMCVID": "86330848044010906711445359296004281516",
+      "CustomerKey": "",
+      "DeviceID": "",
+      "Loyalty": "",
+      "Webstore": ""
+    },
+    "type": "I",
+    "date": "2026-02-18",
+    "search": {
+      "filters": [
+        {
+          "facet": "5495",
+          "values": [
+            "Men's"
+          ]
+        },
+        {
+          "facet": "X_BRAND",
+          "values": [
+            "Nike"
+          ]
+        }
+      ],
+      "page": 0,
+      "size": 96,
+      "sort": 1,
+      "term": "sneakers",
+      "type": "SRLP"
+    },
+    "source": "/v2/search",
+    "time": 1771397507815
+  },
+  "raw_payload": null
+}

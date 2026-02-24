@@ -1,0 +1,601 @@
+{
+  "url": "https://api-search.dickssportinggoods.com/prodauth/ml/v1/events",
+  "method": "PUT",
+  "query_params": {},
+  "payload": {
+    "channel": "web",
+    "date": "2026-02-10",
+    "result": {
+      "facets": [
+        {
+          "facet": "facetCatgroup",
+          "values": [
+            {
+              "value": "12301_202429",
+              "count": 1444
+            },
+            {
+              "value": "12301_1923051",
+              "count": 1287
+            },
+            {
+              "value": "12301_908551",
+              "count": 213
+            },
+            {
+              "value": "12301_202181",
+              "count": 211
+            },
+            {
+              "value": "12301_1378551",
+              "count": 96
+            },
+            {
+              "value": "12301_257552",
+              "count": 95
+            },
+            {
+              "value": "12301_1378552",
+              "count": 54
+            },
+            {
+              "value": "12301_201051",
+              "count": 2
+            },
+            {
+              "value": "12301_202040",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "facet": "X_BRAND",
+          "values": [
+            {
+              "value": "Bink",
+              "count": 2
+            },
+            {
+              "value": "BlenderBottle",
+              "count": 1
+            },
+            {
+              "value": "Bote",
+              "count": 1
+            },
+            {
+              "value": "BruMate",
+              "count": 22
+            },
+            {
+              "value": "CALIA",
+              "count": 1
+            },
+            {
+              "value": "CamelBak",
+              "count": 6
+            },
+            {
+              "value": "CORKCICLE",
+              "count": 1
+            },
+            {
+              "value": "FOCO",
+              "count": 8
+            },
+            {
+              "value": "GameTime Sidekicks",
+              "count": 25
+            },
+            {
+              "value": "Gatorade",
+              "count": 1
+            },
+            {
+              "value": "geckobrands",
+              "count": 1
+            },
+            {
+              "value": "GSI Outdoors",
+              "count": 4
+            },
+            {
+              "value": "High Camp Flasks",
+              "count": 1
+            },
+            {
+              "value": "HYDRAPEAK",
+              "count": 20
+            },
+            {
+              "value": "Hydro Flask",
+              "count": 9
+            },
+            {
+              "value": "HYDROJUG",
+              "count": 23
+            },
+            {
+              "value": "Ice Shaker",
+              "count": 2
+            },
+            {
+              "value": "Logo",
+              "count": 78
+            },
+            {
+              "value": "Nalgene",
+              "count": 1
+            },
+            {
+              "value": "Nathan",
+              "count": 1
+            },
+            {
+              "value": "Owala",
+              "count": 12
+            },
+            {
+              "value": "Silipint",
+              "count": 3
+            },
+            {
+              "value": "Stanley",
+              "count": 76
+            },
+            {
+              "value": "Tervis",
+              "count": 890
+            },
+            {
+              "value": "The LoudCup Company",
+              "count": 1
+            },
+            {
+              "value": "The Memory Company",
+              "count": 241
+            },
+            {
+              "value": "WinCraft",
+              "count": 52
+            },
+            {
+              "value": "YETI",
+              "count": 184
+            }
+          ]
+        },
+        {
+          "facet": "5382",
+          "values": [
+            {
+              "value": "Tumblers",
+              "count": 1568
+            },
+            {
+              "value": "Mugs",
+              "count": 32
+            },
+            {
+              "value": "Glassware",
+              "count": 20
+            },
+            {
+              "value": "Lids & Caps",
+              "count": 11
+            },
+            {
+              "value": "Water Bottles",
+              "count": 9
+            },
+            {
+              "value": "Beverage Sleeves",
+              "count": 8
+            },
+            {
+              "value": "Flasks",
+              "count": 5
+            },
+            {
+              "value": "Cocktail Shakers",
+              "count": 3
+            },
+            {
+              "value": "Hydration Accessories",
+              "count": 3
+            },
+            {
+              "value": "Beverage Holders",
+              "count": 2
+            },
+            {
+              "value": "Beverage Jugs",
+              "count": 2
+            },
+            {
+              "value": "Straws",
+              "count": 2
+            },
+            {
+              "value": "Coolers",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "facet": "4285",
+          "values": [
+            {
+              "value": "Boating & Paddle",
+              "count": 1
+            },
+            {
+              "value": "Camping",
+              "count": 21
+            },
+            {
+              "value": "Casual",
+              "count": 9
+            },
+            {
+              "value": "Cross Training",
+              "count": 1
+            },
+            {
+              "value": "Exercise & Fitness",
+              "count": 2
+            },
+            {
+              "value": "Fan Gear",
+              "count": 1421
+            },
+            {
+              "value": "Hydration",
+              "count": 598
+            },
+            {
+              "value": "Outdoor Cooking",
+              "count": 1
+            },
+            {
+              "value": "Running",
+              "count": 2
+            },
+            {
+              "value": "Water Sports",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "facet": "5004",
+          "values": [
+            {
+              "value": "Sale",
+              "count": 172
+            }
+          ]
+        },
+        {
+          "facet": "dickssportinggoodsofferprice",
+          "values": [
+            {
+              "value": "*-25",
+              "count": 419
+            },
+            {
+              "value": "25-50",
+              "count": 1140
+            },
+            {
+              "value": "50-100",
+              "count": 142
+            },
+            {
+              "value": "100-150",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "facet": "X_BazaarVoice_ratings_DSG",
+          "values": [
+            {
+              "value": "5",
+              "count": 173
+            },
+            {
+              "value": "4+",
+              "count": 347
+            },
+            {
+              "value": "3+",
+              "count": 357
+            },
+            {
+              "value": "2+",
+              "count": 363
+            },
+            {
+              "value": "1+",
+              "count": 374
+            }
+          ]
+        }
+      ],
+      "flags": {
+        "mlBypass": false,
+        "mlGroup": "",
+        "mlRank": false,
+        "mlRewrite": false,
+        "mlSpelling": false
+      },
+      "items": [
+        {
+          "id": "24XPYUTRVLR40ZPRMHYD",
+          "num": 1,
+          "type": "P"
+        },
+        {
+          "id": "24STAU30ZQNCHRPRTHYD",
+          "num": 2,
+          "type": "P"
+        },
+        {
+          "id": "24STAU40ZQNCHRPRTHYD",
+          "num": 3,
+          "type": "P"
+        },
+        {
+          "id": "25STAU30ZCFLWSTRWHYDA",
+          "num": 4,
+          "type": "P"
+        },
+        {
+          "id": "24XPYU32ZTRVLRPRMHYD",
+          "num": 5,
+          "type": "P"
+        },
+        {
+          "id": "17YETARMBLR20WMGSODR",
+          "num": 6,
+          "type": "P"
+        },
+        {
+          "id": "22STAU40ZSTNLYQNCHYDB",
+          "num": 7,
+          "type": "P"
+        },
+        {
+          "id": "25OWAUHYDR12ZSMTHSVCC",
+          "num": 8,
+          "type": "P"
+        },
+        {
+          "id": "24HRJURS25ZTMBLRXHYD",
+          "num": 9,
+          "type": "P"
+        },
+        {
+          "id": "23YETU20ZRMBLRSTKHYD",
+          "num": 10,
+          "type": "P"
+        },
+        {
+          "id": "24HRJUR30ZXXXXXXXHYDA",
+          "num": 11,
+          "type": "P"
+        },
+        {
+          "id": "24TFYU24ZSTLTMBLRHYD",
+          "num": 12,
+          "type": "P"
+        },
+        {
+          "id": "23STAU14ZQNCHRH20HYD",
+          "num": 13,
+          "type": "P"
+        },
+        {
+          "id": "23YETU16ZRMBLRSTKHYD",
+          "num": 14,
+          "type": "P"
+        },
+        {
+          "id": "23HFLU32ZTRVLTMBLHYD",
+          "num": 15,
+          "type": "P"
+        },
+        {
+          "id": "25YETUHYDRRMBLR40ZAQQ",
+          "num": 16,
+          "type": "P"
+        },
+        {
+          "id": "24HFLU20ZTMBLRSTRHYD",
+          "num": 17,
+          "type": "P"
+        },
+        {
+          "id": "25XPYAHYDRJG40ZSPHYDA",
+          "num": 18,
+          "type": "P"
+        },
+        {
+          "id": "24XPYUHYDRJG32ZTRHYD",
+          "num": 19,
+          "type": "P"
+        },
+        {
+          "id": "24YETURMBLR42ZSTRHYD",
+          "num": 20,
+          "type": "P"
+        },
+        {
+          "id": "25BINAHYDR17ZSPTMBFMU",
+          "num": 21,
+          "type": "P"
+        },
+        {
+          "id": "22STAU20ZSTNLYQNCHYDA",
+          "num": 22,
+          "type": "P"
+        },
+        {
+          "id": "22STAU30ZSTNLYQNCHYD",
+          "num": 23,
+          "type": "P"
+        },
+        {
+          "id": "25TFYU30ZWLFSTRVLHYD",
+          "num": 24,
+          "type": "P"
+        },
+        {
+          "id": "25HYDUHYDRSPRT20ZXBFB",
+          "num": 25,
+          "type": "P"
+        },
+        {
+          "id": "25THEUHYDR23ZLDCPWOAE",
+          "num": 26,
+          "type": "P"
+        },
+        {
+          "id": "22STAU30ZSTNLYQNCHYDB",
+          "num": 27,
+          "type": "P"
+        },
+        {
+          "id": "24XPYU20ZTRVLRPRMHYD",
+          "num": 28,
+          "type": "P"
+        },
+        {
+          "id": "22STAU30ZSTNLYCFLHYD",
+          "num": 29,
+          "type": "P"
+        },
+        {
+          "id": "24XPYUTRVLR40ZXXXHYD",
+          "num": 30,
+          "type": "P"
+        },
+        {
+          "id": "25STAU20ZQNCHRH20HYDA",
+          "num": 31,
+          "type": "P"
+        },
+        {
+          "id": "24HRJUR30ZXXXXXXXHYD",
+          "num": 32,
+          "type": "P"
+        },
+        {
+          "id": "17YETARMBLR30WMGSODR",
+          "num": 33,
+          "type": "P"
+        },
+        {
+          "id": "25STAU16ZVRYDYTMBHYD",
+          "num": 34,
+          "type": "P"
+        },
+        {
+          "id": "24TFYUWL20ZSMTHSPHYD",
+          "num": 35,
+          "type": "P"
+        },
+        {
+          "id": "24HRJUR40ZXXXXXXXHYD",
+          "num": 36,
+          "type": "P"
+        },
+        {
+          "id": "25TFYU40ZWLFSTRVLHYD",
+          "num": 37,
+          "type": "P"
+        },
+        {
+          "id": "25STAUHYDR40ZQNCHREAE",
+          "num": 38,
+          "type": "P"
+        },
+        {
+          "id": "25STAU30ZQNCHRH20HYDBCAL",
+          "num": 39,
+          "type": "P"
+        },
+        {
+          "id": "24TFYU40ZWLSSTMBLHYD",
+          "num": 40,
+          "type": "P"
+        },
+        {
+          "id": "24STAU20ZQNCHRPRTHYD",
+          "num": 41,
+          "type": "P"
+        },
+        {
+          "id": "24HRJUR40ZWTHPRMMHYD",
+          "num": 42,
+          "type": "P"
+        },
+        {
+          "id": "25STAU20ZVRYDYTMBHYD",
+          "num": 43,
+          "type": "P"
+        },
+        {
+          "id": "25HFLU40ZTRVLTMBLHYD",
+          "num": 44,
+          "type": "P"
+        },
+        {
+          "id": "25BRUUHYDRR30ZXXXXSUC",
+          "num": 45,
+          "type": "P"
+        },
+        {
+          "id": "25STAU30ZH20FLTDQHYD",
+          "num": 46,
+          "type": "P"
+        },
+        {
+          "id": "25STAU30ZCFLWFSTFHYD",
+          "num": 47,
+          "type": "P"
+        },
+        {
+          "id": "25OWAUHYDR24ZSMTHSLQC",
+          "num": 48,
+          "type": "P"
+        }
+      ],
+      "took": 0,
+      "total": 1667,
+      "type": "NRM"
+    },
+    "search": {
+      "filters": [],
+      "page": 0,
+      "size": 48,
+      "sort": 0,
+      "term": "tumbler",
+      "type": "SRLP"
+    },
+    "source": "/v2/search",
+    "store": "DSG",
+    "time": 1770776543108,
+    "track": {
+      "AdobeMCVID": "79067738221663582510577538832649243426",
+      "CustomerKey": "",
+      "DeviceID": "",
+      "Loyalty": "",
+      "Webstore": ""
+    },
+    "type": "S",
+    "id": "a63a2af3-64a1-40fc-9cdd-c24d82783a17"
+  },
+  "raw_payload": null
+}

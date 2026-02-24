@@ -1,0 +1,61 @@
+{
+  "url": "https://api-search.dickssportinggoods.com/prodauth/ml/v1/events",
+  "method": "PUT",
+  "query_params": {},
+  "payload": {
+    "parentId": "a3a5ad42-c450-4e9e-8c96-8b76f36d39db",
+    "channel": "web",
+    "id": "47defdae-a953-496a-b8e3-b1a23e39c075",
+    "result": {
+      "facets": [],
+      "flags": {
+        "mlBypass": false,
+        "mlGroup": "",
+        "mlRank": false,
+        "mlRewrite": false,
+        "mlSpelling": false
+      },
+      "items": [
+        {
+          "id": "25WILUNBTKFFBSKTCBKB",
+          "num": 7,
+          "type": "P"
+        },
+        {
+          "id": "22WILMNCVNXT295XXBKB",
+          "num": 8,
+          "type": "P"
+        },
+        {
+          "id": "620f0dc468392026-01-26T02:28:05-9",
+          "num": 9,
+          "type": "PCS"
+        }
+      ],
+      "took": 0,
+      "total": 3,
+      "type": "NRM"
+    },
+    "store": "DSG",
+    "track": {
+      "AdobeMCVID": "43208241754171865091393617869423296901",
+      "CustomerKey": "",
+      "DeviceID": "",
+      "Loyalty": "",
+      "Webstore": ""
+    },
+    "type": "I",
+    "date": "2026-02-06",
+    "search": {
+      "filters": [],
+      "page": 0,
+      "size": 48,
+      "sort": 0,
+      "term": "basketball",
+      "type": "SRLP"
+    },
+    "source": "/v2/search",
+    "time": 1770359420670
+  },
+  "raw_payload": null
+}

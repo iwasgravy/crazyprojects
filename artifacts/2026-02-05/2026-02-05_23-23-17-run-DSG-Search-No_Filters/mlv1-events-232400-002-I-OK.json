@@ -1,0 +1,56 @@
+{
+  "url": "https://api-search.dickssportinggoods.com/prodauth/ml/v1/events",
+  "method": "PUT",
+  "query_params": {},
+  "payload": {
+    "parentId": "7e1e281f-8d2c-48bd-bc87-5e72d27da68e",
+    "channel": "web",
+    "id": "ec40797f-7811-42f4-8552-3de422ef12eb",
+    "result": {
+      "facets": [],
+      "flags": {
+        "mlBypass": false,
+        "mlGroup": "",
+        "mlRank": false,
+        "mlRewrite": false,
+        "mlSpelling": false
+      },
+      "items": [
+        {
+          "id": "16VTXUTNKRSHRPNRCCUT",
+          "num": 1,
+          "type": "P"
+        },
+        {
+          "id": "16VTXUHKRXXXXXXXXCUT",
+          "num": 2,
+          "type": "P"
+        }
+      ],
+      "took": 0,
+      "total": 2,
+      "type": "NRM"
+    },
+    "store": "DSG",
+    "track": {
+      "AdobeMCVID": "76499680993751416440672669958570251393",
+      "CustomerKey": "",
+      "DeviceID": "",
+      "Loyalty": "",
+      "Webstore": ""
+    },
+    "type": "I",
+    "date": "2026-02-05",
+    "search": {
+      "filters": [],
+      "page": 0,
+      "size": 48,
+      "sort": 0,
+      "term": "red pen",
+      "type": "SRLP"
+    },
+    "source": "/v2/search",
+    "time": 1770351813067
+  },
+  "raw_payload": null
+}

@@ -1,0 +1,1026 @@
+{
+  "url": "https://api-search.dickssportinggoods.com/prodauth/ml/v1/events",
+  "method": "PUT",
+  "query_params": {},
+  "payload": {
+    "channel": "web",
+    "date": "2026-02-17",
+    "result": {
+      "facets": [
+        {
+          "facet": "facetCatgroup",
+          "values": [
+            {
+              "value": "12301_202107",
+              "count": 169
+            },
+            {
+              "value": "12301_202132",
+              "count": 169
+            }
+          ]
+        },
+        {
+          "facet": "5495",
+          "values": [
+            {
+              "value": "Men's",
+              "count": 169
+            },
+            {
+              "value": "Women's",
+              "count": 176
+            },
+            {
+              "value": "Boys'",
+              "count": 93
+            },
+            {
+              "value": "Girls'",
+              "count": 93
+            }
+          ]
+        },
+        {
+          "facet": "X_BRAND",
+          "values": [
+            {
+              "value": "adidas",
+              "count": 44
+            },
+            {
+              "value": "ANTA",
+              "count": 4
+            },
+            {
+              "value": "Converse",
+              "count": 3
+            },
+            {
+              "value": "Crossover Culture",
+              "count": 1
+            },
+            {
+              "value": "Jordan",
+              "count": 98
+            },
+            {
+              "value": "New Balance",
+              "count": 11
+            },
+            {
+              "value": "Nike",
+              "count": 169
+            },
+            {
+              "value": "PUMA",
+              "count": 24
+            },
+            {
+              "value": "Reebok",
+              "count": 11
+            },
+            {
+              "value": "Under Armour",
+              "count": 18
+            }
+          ]
+        },
+        {
+          "facet": "5212",
+          "values": [
+            {
+              "value": "3.5",
+              "count": 7
+            },
+            {
+              "value": "4.0",
+              "count": 9
+            },
+            {
+              "value": "4.5",
+              "count": 35
+            },
+            {
+              "value": "5.0",
+              "count": 33
+            },
+            {
+              "value": "5.5",
+              "count": 31
+            },
+            {
+              "value": "6.0",
+              "count": 31
+            },
+            {
+              "value": "6.5",
+              "count": 33
+            },
+            {
+              "value": "7.0",
+              "count": 40
+            },
+            {
+              "value": "7.5",
+              "count": 106
+            },
+            {
+              "value": "8.0",
+              "count": 114
+            },
+            {
+              "value": "8.5",
+              "count": 120
+            },
+            {
+              "value": "9.0",
+              "count": 116
+            },
+            {
+              "value": "9.5",
+              "count": 130
+            },
+            {
+              "value": "10.0",
+              "count": 124
+            },
+            {
+              "value": "10.5",
+              "count": 125
+            },
+            {
+              "value": "11.0",
+              "count": 118
+            },
+            {
+              "value": "11.5",
+              "count": 122
+            },
+            {
+              "value": "12.0",
+              "count": 118
+            },
+            {
+              "value": "12.5",
+              "count": 11
+            },
+            {
+              "value": "13.0",
+              "count": 113
+            },
+            {
+              "value": "13.5",
+              "count": 3
+            },
+            {
+              "value": "14.0",
+              "count": 96
+            },
+            {
+              "value": "15.0",
+              "count": 6
+            },
+            {
+              "value": "16.0",
+              "count": 2
+            },
+            {
+              "value": "19.0",
+              "count": 7
+            }
+          ]
+        },
+        {
+          "facet": "5213",
+          "values": [
+            {
+              "value": "5.0",
+              "count": 7
+            },
+            {
+              "value": "5.5",
+              "count": 9
+            },
+            {
+              "value": "6.0",
+              "count": 35
+            },
+            {
+              "value": "6.5",
+              "count": 33
+            },
+            {
+              "value": "7.0",
+              "count": 31
+            },
+            {
+              "value": "7.5",
+              "count": 31
+            },
+            {
+              "value": "8.0",
+              "count": 33
+            },
+            {
+              "value": "8.5",
+              "count": 40
+            },
+            {
+              "value": "9.0",
+              "count": 106
+            },
+            {
+              "value": "9.5",
+              "count": 114
+            },
+            {
+              "value": "10.0",
+              "count": 120
+            },
+            {
+              "value": "10.5",
+              "count": 122
+            },
+            {
+              "value": "11.0",
+              "count": 130
+            },
+            {
+              "value": "11.5",
+              "count": 124
+            },
+            {
+              "value": "12.0",
+              "count": 125
+            },
+            {
+              "value": "12.5",
+              "count": 118
+            },
+            {
+              "value": "13.0",
+              "count": 122
+            },
+            {
+              "value": "13.5",
+              "count": 118
+            },
+            {
+              "value": "14.0",
+              "count": 11
+            },
+            {
+              "value": "14.5",
+              "count": 113
+            },
+            {
+              "value": "15.0",
+              "count": 3
+            },
+            {
+              "value": "15.5",
+              "count": 96
+            },
+            {
+              "value": "16.5",
+              "count": 6
+            },
+            {
+              "value": "17.5",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "facet": "5471",
+          "values": [
+            {
+              "value": "Medium",
+              "count": 169
+            }
+          ]
+        },
+        {
+          "facet": "5588",
+          "values": [
+            {
+              "value": "Rubber Construction",
+              "count": 69
+            },
+            {
+              "value": "Slip-Resistant",
+              "count": 9
+            }
+          ]
+        },
+        {
+          "facet": "3453",
+          "values": [
+            {
+              "value": "Devin Booker",
+              "count": 7
+            },
+            {
+              "value": "Giannis Antetokounmpo",
+              "count": 31
+            },
+            {
+              "value": "Ja Morant",
+              "count": 12
+            },
+            {
+              "value": "Jayson Tatum",
+              "count": 1
+            },
+            {
+              "value": "Kevin Durant",
+              "count": 18
+            },
+            {
+              "value": "Kobe Bryant",
+              "count": 7
+            },
+            {
+              "value": "LeBron James",
+              "count": 22
+            },
+            {
+              "value": "Victor Wembanyama",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "facet": "5203",
+          "values": [
+            {
+              "value": "A'ja Wilson",
+              "count": 12
+            },
+            {
+              "value": "Diana Taurasi",
+              "count": 2
+            },
+            {
+              "value": "Jewell Loyd",
+              "count": 1
+            },
+            {
+              "value": "Sabrina Ionescu",
+              "count": 16
+            }
+          ]
+        },
+        {
+          "facet": "3398",
+          "values": [
+            {
+              "value": "Low",
+              "count": 132
+            },
+            {
+              "value": "Mid",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "facet": "3232",
+          "values": [
+            {
+              "value": "Black",
+              "count": 34
+            },
+            {
+              "value": "Gray",
+              "count": 30
+            },
+            {
+              "value": "White",
+              "count": 25
+            },
+            {
+              "value": "Blue",
+              "count": 23
+            },
+            {
+              "value": "Purple",
+              "count": 15
+            },
+            {
+              "value": "Green",
+              "count": 14
+            },
+            {
+              "value": "Pink",
+              "count": 12
+            },
+            {
+              "value": "Red",
+              "count": 12
+            },
+            {
+              "value": "Multi",
+              "count": 10
+            },
+            {
+              "value": "Orange",
+              "count": 7
+            },
+            {
+              "value": "Brown",
+              "count": 5
+            },
+            {
+              "value": "Yellow",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "facet": "5004",
+          "values": [
+            {
+              "value": "Sale",
+              "count": 75
+            }
+          ]
+        },
+        {
+          "facet": "dickssportinggoodsofferprice",
+          "values": [
+            {
+              "value": "25-50",
+              "count": 2
+            },
+            {
+              "value": "50-100",
+              "count": 60
+            },
+            {
+              "value": "100-150",
+              "count": 67
+            },
+            {
+              "value": "150-250",
+              "count": 45
+            }
+          ]
+        },
+        {
+          "facet": "X_BazaarVoice_ratings_DSG",
+          "values": [
+            {
+              "value": "5",
+              "count": 28
+            },
+            {
+              "value": "4+",
+              "count": 105
+            },
+            {
+              "value": "3+",
+              "count": 129
+            },
+            {
+              "value": "2+",
+              "count": 134
+            },
+            {
+              "value": "1+",
+              "count": 135
+            }
+          ]
+        }
+      ],
+      "flags": {
+        "mlBypass": false,
+        "mlGroup": "",
+        "mlRank": false,
+        "mlRewrite": false,
+        "mlSpelling": false
+      },
+      "items": [
+        {
+          "id": "24NIKAGTCTCDMYTBBMNK",
+          "num": 1,
+          "type": "P"
+        },
+        {
+          "id": "25NIKAMMRTLTY4FNDMNK",
+          "num": 2,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKMMRTLTY4CDF",
+          "num": 3,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKMMRTLTY4DAE",
+          "num": 4,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKMMRTLTY4BFC",
+          "num": 5,
+          "type": "P"
+        },
+        {
+          "id": "24NIKAGNNSMMRTLTYMNKA",
+          "num": 6,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKNTBBLKXXFCA",
+          "num": 7,
+          "type": "P"
+        },
+        {
+          "id": "25NIKAJ2TMYBDYXXXMNK",
+          "num": 8,
+          "type": "P"
+        },
+        {
+          "id": "25NIKWNSWPXXXXXXXSOW",
+          "num": 10,
+          "type": "P"
+        },
+        {
+          "id": "25NIKAMMRTLTY4VRGMNK",
+          "num": 11,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKNCHMPGNXEAD",
+          "num": 12,
+          "type": "P"
+        },
+        {
+          "id": "25NIKWSBRN2THHSTLSOW",
+          "num": 13,
+          "type": "P"
+        },
+        {
+          "id": "25NIKAZMGTHSTL3WMSOW",
+          "num": 14,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKLBRNWTNSFEE",
+          "num": 15,
+          "type": "P"
+        },
+        {
+          "id": "25NIKAJ2SCRTCHXXXMNK",
+          "num": 17,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKNKPRCSN8QQE",
+          "num": 18,
+          "type": "P"
+        },
+        {
+          "id": "25NIKALBRNWTNSS9SMNK",
+          "num": 19,
+          "type": "P"
+        },
+        {
+          "id": "25NIKAZMFRK6VXXXXMNK",
+          "num": 20,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKNRYLRDXXEAD",
+          "num": 22,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKZMFRK7TPBBC",
+          "num": 23,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKZMFRK7TBBFD",
+          "num": 24,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKZMFRK7WLBCE",
+          "num": 25,
+          "type": "P"
+        },
+        {
+          "id": "25NIKAPRCSN7WHTBLMNK",
+          "num": 26,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKNKPRCSNVQWK",
+          "num": 27,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKGTJMPCDMWYA",
+          "num": 29,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKNKPRCSNVCYS",
+          "num": 30,
+          "type": "P"
+        },
+        {
+          "id": "25NIKAKD18STPLSNTMNK",
+          "num": 31,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKNGLDYLWXBEC",
+          "num": 32,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKNPNKXXXXBEB",
+          "num": 34,
+          "type": "P"
+        },
+        {
+          "id": "25NIKWSBRN2CTVTXXSOW",
+          "num": 35,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKMMRTLTY4TMY",
+          "num": 36,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKMMRTLTY4CFB",
+          "num": 37,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKMMRTLTY4ABA",
+          "num": 38,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKMMRTLTY4JTG",
+          "num": 39,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKNDGMMXXXFED",
+          "num": 41,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKZMFRK7FCEFA",
+          "num": 42,
+          "type": "P"
+        },
+        {
+          "id": "25NIKAMMRTLTY4LMXMNK",
+          "num": 43,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASK0808NKJGUJQ",
+          "num": 44,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKZMFRK7NWAFE",
+          "num": 46,
+          "type": "P"
+        },
+        {
+          "id": "25NIKAKD18LNCHXXXMNK",
+          "num": 47,
+          "type": "P"
+        },
+        {
+          "id": "25NIKALBRN22BWXXXMNK",
+          "num": 48,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASK0306NKKDJII",
+          "num": 49,
+          "type": "P"
+        },
+        {
+          "id": "23NIKAGNNSMMRTLTYMNKA",
+          "num": 50,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKBK1RRXXXBAD",
+          "num": 51,
+          "type": "P"
+        },
+        {
+          "id": "23NIKAZMGTHSTL2SWMNK",
+          "num": 52,
+          "type": "P"
+        },
+        {
+          "id": "25NIKWSBRN2LCKDNXSOW",
+          "num": 53,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKNCNDYCRNCDF",
+          "num": 54,
+          "type": "P"
+        },
+        {
+          "id": "25NIKAZMFRK7FLPTHMNK",
+          "num": 55,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKZMFRK7WRCED",
+          "num": 56,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKSBRN3NSCAMU",
+          "num": 57,
+          "type": "P"
+        },
+        {
+          "id": "24NIKWSBRN2TBBLKXSOW",
+          "num": 58,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKSBRN3MRLADF",
+          "num": 59,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKSBRN3CCLEDA",
+          "num": 60,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKSBRN3SHTVZS",
+          "num": 61,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKGTCTCDMYABE",
+          "num": 62,
+          "type": "P"
+        },
+        {
+          "id": "23NIKAZMGTCTCDMYLMNKA",
+          "num": 63,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKBK195XXXKTO",
+          "num": 64,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKKD18TBGMFBD",
+          "num": 65,
+          "type": "P"
+        },
+        {
+          "id": "24NIKAZMFRK6RSSXXMNKA",
+          "num": 66,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABK1DSRTNGHTMNK",
+          "num": 67,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKLBRNWTNSDCC",
+          "num": 68,
+          "type": "P"
+        },
+        {
+          "id": "25NIKALBRNNXXTGNGMNKA",
+          "num": 69,
+          "type": "P"
+        },
+        {
+          "id": "25NIKAKD18PLTNMXXMNK",
+          "num": 70,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKJ3CCNTMLECE",
+          "num": 71,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKJ3TRQGRNFBE",
+          "num": 72,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKBK1HLLWNACB",
+          "num": 73,
+          "type": "P"
+        },
+        {
+          "id": "25NIKAKD18KCXXXXXMNK",
+          "num": 74,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKKD18WNDXBAF",
+          "num": 75,
+          "type": "P"
+        },
+        {
+          "id": "25NIKALBRNNXXTGNRMNK",
+          "num": 76,
+          "type": "P"
+        },
+        {
+          "id": "24NIKALBRNWTNSS8FMNK",
+          "num": 77,
+          "type": "P"
+        },
+        {
+          "id": "24NIKALBRNWTNSS8TMNK",
+          "num": 78,
+          "type": "P"
+        },
+        {
+          "id": "24NIKALBRNWTNSS8DMNK",
+          "num": 79,
+          "type": "P"
+        },
+        {
+          "id": "24NIKALBRNWTNSS8MMNK",
+          "num": 80,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKKD18NFNSEDB",
+          "num": 81,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKNMSW26XXNEE",
+          "num": 82,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKGNNSFRK7RGI",
+          "num": 83,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKNLWYSSHNFWW",
+          "num": 84,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKNPNKGLDXTRA",
+          "num": 85,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKZMFRK7THBFF",
+          "num": 86,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKNMVPSXXXACA",
+          "num": 87,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKZMFRK7DCQII",
+          "num": 88,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKZMFRK7BRDEF",
+          "num": 89,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKZMFRK7CSBXP",
+          "num": 90,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKNLMLMXXXAGS",
+          "num": 91,
+          "type": "P"
+        },
+        {
+          "id": "25NIKALBRNWTNSS8BMNK",
+          "num": 92,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASK0801NKKDXQE",
+          "num": 93,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABK1DSRTCMPXMNK",
+          "num": 94,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKJ2XXXXXXLGM",
+          "num": 95,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKGTCT3TRBABA",
+          "num": 96,
+          "type": "P"
+        },
+        {
+          "id": "25NIKAKD18SNCSXXXMNK",
+          "num": 97,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKJ3LXSWXXYVO",
+          "num": 98,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKJ3RNGXXXFED",
+          "num": 99,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKJ3PFLXXXUAW",
+          "num": 100,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKZMFRK7SNDCA",
+          "num": 101,
+          "type": "P"
+        },
+        {
+          "id": "25NIKAKD18BYSNDGRMNK",
+          "num": 102,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKGTCT1WHTDFA",
+          "num": 103,
+          "type": "P"
+        }
+      ],
+      "took": 0,
+      "total": 169,
+      "type": null
+    },
+    "search": {
+      "category": "12301_260568",
+      "filters": [
+        {
+          "facet": "5495",
+          "values": [
+            "Men's"
+          ]
+        },
+        {
+          "facet": "X_BRAND",
+          "values": [
+            "Nike"
+          ]
+        }
+      ],
+      "page": 0,
+      "size": 96,
+      "sort": 3,
+      "term": null,
+      "type": "PLP"
+    },
+    "source": "/v2/search",
+    "store": "DSG",
+    "time": 1771389624664,
+    "track": {
+      "AdobeMCVID": "78605561050893727113967618981269904099",
+      "CustomerKey": "",
+      "DeviceID": "",
+      "Loyalty": "",
+      "Webstore": ""
+    },
+    "type": "S",
+    "id": "686a9048-42f6-42a5-b0c9-e1a97e3bdf01"
+  },
+  "raw_payload": null
+}

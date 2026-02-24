@@ -1,0 +1,62 @@
+{
+  "url": "https://api-search.dickssportinggoods.com/prodauth/ml/v1/events",
+  "method": "PUT",
+  "query_params": {},
+  "payload": {
+    "parentId": "836589eb-023d-4b31-b1e9-0655e5684e0c",
+    "channel": "web",
+    "id": "2ff4f10c-6645-4b4f-963b-7764cbcf0c76",
+    "result": {
+      "facets": [],
+      "flags": {
+        "mlBypass": false,
+        "mlGroup": "",
+        "mlRank": false,
+        "mlRewrite": false,
+        "mlSpelling": false
+      },
+      "items": [
+        {
+          "id": "25NIKABASKNKGTCTYBHZM",
+          "num": 1,
+          "type": "PP"
+        },
+        {
+          "id": "25JORABASKLK5VNMXXIJY",
+          "num": 2,
+          "type": "PP"
+        },
+        {
+          "id": "25NIKALBRNXXSTCKNMNK",
+          "num": 3,
+          "type": "PP"
+        }
+      ],
+      "took": 0,
+      "total": 3,
+      "type": null
+    },
+    "store": "DSG",
+    "track": {
+      "AdobeMCVID": "49524735597636690463092767579498447762",
+      "CustomerKey": "",
+      "DeviceID": "",
+      "Loyalty": "",
+      "Webstore": ""
+    },
+    "type": "I",
+    "date": "2026-02-10",
+    "search": {
+      "category": "12301_260568",
+      "filters": [],
+      "page": 0,
+      "size": 48,
+      "sort": 5,
+      "term": null,
+      "type": "PLP"
+    },
+    "source": "/v2/search",
+    "time": 1770773760145
+  },
+  "raw_payload": null
+}

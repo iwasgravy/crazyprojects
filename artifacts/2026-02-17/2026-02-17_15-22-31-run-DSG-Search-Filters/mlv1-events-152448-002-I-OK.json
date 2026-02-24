@@ -1,0 +1,123 @@
+{
+  "url": "https://api-search.dickssportinggoods.com/prodauth/ml/v1/events",
+  "method": "PUT",
+  "query_params": {},
+  "payload": {
+    "parentId": "7d3e0039-2681-4076-b0aa-01953f9bfb7f",
+    "channel": "web",
+    "id": "df174348-70de-4668-88d9-c16a244b4589",
+    "result": {
+      "facets": [
+        {
+          "facet": "5495",
+          "values": [
+            {
+              "count": 687,
+              "value": "Women's"
+            }
+          ]
+        },
+        {
+          "facet": "facetCatgroup",
+          "values": [
+            {
+              "count": 687,
+              "value": "12301_202102"
+            }
+          ]
+        },
+        {
+          "facet": "X_BRAND",
+          "values": [
+            {
+              "count": 687,
+              "value": "Nike"
+            }
+          ]
+        }
+      ],
+      "flags": {
+        "mlBypass": false,
+        "mlGroup": "",
+        "mlRank": false,
+        "mlRewrite": false,
+        "mlSpelling": false
+      },
+      "items": [
+        {
+          "id": "25NIKABASKNDGMMXXXFED",
+          "num": 1,
+          "type": "P"
+        },
+        {
+          "id": "23NIKWSCPMMNTMBLKRNN",
+          "num": 2,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKJ2XXXXXXLGM",
+          "num": 3,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKNKPRCSNVQWK",
+          "num": 4,
+          "type": "P"
+        },
+        {
+          "id": "24NIKWGPCHLLNG1SPFTW",
+          "num": 5,
+          "type": "P"
+        },
+        {
+          "id": "24NIKWRNNSPWHTGRYFTW",
+          "num": 6,
+          "type": "P"
+        }
+      ],
+      "took": 0,
+      "total": 6,
+      "type": "NRM"
+    },
+    "store": "DSG",
+    "track": {
+      "AdobeMCVID": "60945009568128282640055901081324291824",
+      "CustomerKey": "",
+      "DeviceID": "",
+      "Loyalty": "",
+      "Webstore": ""
+    },
+    "type": "I",
+    "date": "2026-02-17",
+    "search": {
+      "filters": [
+        {
+          "facet": "5495",
+          "values": [
+            "Women's"
+          ]
+        },
+        {
+          "facet": "X_BRAND",
+          "values": [
+            "Nike"
+          ]
+        },
+        {
+          "facet": "facetCatgroup",
+          "values": [
+            "12301_202102"
+          ]
+        }
+      ],
+      "page": 1,
+      "size": 48,
+      "sort": 0,
+      "term": "shoes",
+      "type": "SRLP"
+    },
+    "source": "/v2/search",
+    "time": 1771359858455
+  },
+  "raw_payload": null
+}

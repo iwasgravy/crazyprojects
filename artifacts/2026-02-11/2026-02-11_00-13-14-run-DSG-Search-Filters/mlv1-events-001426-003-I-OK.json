@@ -1,0 +1,93 @@
+{
+  "url": "https://api-search.dickssportinggoods.com/prodauth/ml/v1/events",
+  "method": "PUT",
+  "query_params": {},
+  "payload": {
+    "parentId": "e05747fe-4a91-478a-95d1-df4514006a63",
+    "channel": "web",
+    "id": "fbe4abc4-fae0-4b37-b663-7bd69ff694e6",
+    "result": {
+      "facets": [
+        {
+          "facet": "5495",
+          "values": [
+            {
+              "count": 511,
+              "value": "Men's"
+            }
+          ]
+        },
+        {
+          "facet": "facetCatgroup",
+          "values": [
+            {
+              "count": 511,
+              "value": "12301_201051"
+            }
+          ]
+        }
+      ],
+      "flags": {
+        "mlBypass": false,
+        "mlGroup": "",
+        "mlRank": false,
+        "mlRewrite": false,
+        "mlSpelling": false
+      },
+      "items": [
+        {
+          "id": "25NIKACASUNKVRSTYLCBC",
+          "num": 1,
+          "type": "P"
+        },
+        {
+          "id": "25NIKABASKNKGTCTYBHZM",
+          "num": 2,
+          "type": "P"
+        },
+        {
+          "id": "25NIKMBASKMNKTFSBRFBA",
+          "num": 3,
+          "type": "P"
+        }
+      ],
+      "took": 0,
+      "total": 3,
+      "type": "NRM"
+    },
+    "store": "DSG",
+    "track": {
+      "AdobeMCVID": "02145461224095965501224654341077438234",
+      "CustomerKey": "",
+      "DeviceID": "",
+      "Loyalty": "",
+      "Webstore": ""
+    },
+    "type": "I",
+    "date": "2026-02-11",
+    "search": {
+      "filters": [
+        {
+          "facet": "5495",
+          "values": [
+            "Men's"
+          ]
+        },
+        {
+          "facet": "facetCatgroup",
+          "values": [
+            "12301_201051"
+          ]
+        }
+      ],
+      "page": 0,
+      "size": 48,
+      "sort": 0,
+      "term": "basketball",
+      "type": "SRLP"
+    },
+    "source": "/v2/search",
+    "time": 1770786850909
+  },
+  "raw_payload": null
+}

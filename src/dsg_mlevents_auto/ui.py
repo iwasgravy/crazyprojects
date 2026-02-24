@@ -4,6 +4,42 @@ import tkinter as tk
 from tkinter import messagebox
 
 
+def _attach_hover_tooltip(widget, text: str):
+    tooltip_state: dict[str, tk.Toplevel | None] = {"window": None}
+
+    def _show(_event=None):
+        if tooltip_state["window"] is not None:
+            return
+        tip = tk.Toplevel(widget)
+        tip.wm_overrideredirect(True)
+        tip.wm_attributes("-topmost", True)
+        x = widget.winfo_rootx() + 14
+        y = widget.winfo_rooty() + widget.winfo_height() + 6
+        tip.wm_geometry(f"+{x}+{y}")
+        tk.Label(
+            tip,
+            text=text,
+            bg="#fffde7",
+            fg="#111111",
+            relief="solid",
+            borderwidth=1,
+            padx=6,
+            pady=4,
+            justify="left",
+            wraplength=280,
+        ).pack()
+        tooltip_state["window"] = tip
+
+    def _hide(_event=None):
+        tip = tooltip_state.get("window")
+        if tip is not None:
+            tip.destroy()
+            tooltip_state["window"] = None
+
+    widget.bind("<Enter>", _show)
+    widget.bind("<Leave>", _hide)
+
+
 def show_test_data_modal() -> dict | None:
     root = tk.Tk()
     root.withdraw()
@@ -15,11 +51,14 @@ def show_test_data_modal() -> dict | None:
 
     store_var = tk.StringVar(value="DSG")
     search_type_var = tk.StringVar(value="Search")
+    search_mode_var = tk.StringVar(value="Normal")
     term_var = tk.StringVar()
     family_page_var = tk.StringVar()
     sort_var = tk.StringVar(value="Most Relevant")
     size_var = tk.StringVar(value="48")
     apply_filters_var = tk.BooleanVar(value=False)
+    navigate_to_other_page_var = tk.BooleanVar(value=False)
+    navigate_to_page_var = tk.IntVar(value=1)
     result: dict | None = None
 
     def _set_sort_options(options: list[str], default_value: str):
@@ -33,6 +72,7 @@ def show_test_data_modal() -> dict | None:
         if search_type_var.get() == "Search":
             term_frame.grid()
             family_frame.grid_remove()
+            mode_frame.grid()
             _set_sort_options(
                 [
                     "Most Relevant",
@@ -48,6 +88,7 @@ def show_test_data_modal() -> dict | None:
         else:
             term_frame.grid_remove()
             family_frame.grid()
+            mode_frame.grid_remove()
             _set_sort_options(
                 [
                     "Top Sellers",
@@ -77,11 +118,14 @@ def show_test_data_modal() -> dict | None:
         result = {
             "store": store_var.get(),
             "search_type": search_type,
+            "search_mode": search_mode_var.get(),
             "term": term,
             "family_page": family_page,
             "sort": sort_var.get(),
             "size": size_var.get(),
             "apply_filters": apply_filters_var.get(),
+            "navigate_to_other_page": navigate_to_other_page_var.get(),
+            "navigate_to_page": int(navigate_to_page_var.get()),
         }
         dialog.destroy()
 
@@ -91,8 +135,8 @@ def show_test_data_modal() -> dict | None:
     container = tk.Frame(dialog, padx=16, pady=16)
     container.grid(row=0, column=0)
     # Keep a stable size so the window doesn't jump when widgets show/hide.
-    dialog.geometry("420x360")
-    dialog.minsize(420, 360)
+    dialog.geometry("420x430")
+    dialog.minsize(420, 430)
 
     tk.Label(container, text="Store").grid(row=0, column=0, sticky="w")
     store_menu = tk.OptionMenu(container, store_var, "DSG", "GG", "PL")
@@ -102,7 +146,7 @@ def show_test_data_modal() -> dict | None:
     search_menu = tk.OptionMenu(container, search_type_var, "Search", "Browse", command=lambda _: set_mode())
     search_menu.grid(row=1, column=1, sticky="ew", padx=(8, 0), pady=(8, 0))
 
-    tk.Label(container, text="Sort").grid(row=3, column=0, sticky="w", pady=(8, 0))
+    tk.Label(container, text="Sort").grid(row=5, column=0, sticky="w", pady=(8, 0))
     sort_menu = tk.OptionMenu(
         container,
         sort_var,
@@ -115,19 +159,61 @@ def show_test_data_modal() -> dict | None:
         "Brand (A-Z)",
         "Featured",
     )
-    sort_menu.grid(row=3, column=1, sticky="ew", padx=(8, 0), pady=(8, 0))
+    sort_menu.grid(row=5, column=1, sticky="ew", padx=(8, 0), pady=(8, 0))
 
-    tk.Label(container, text="View").grid(row=4, column=0, sticky="w", pady=(8, 0))
+    tk.Label(container, text="View").grid(row=6, column=0, sticky="w", pady=(8, 0))
     size_menu = tk.OptionMenu(container, size_var, "48", "96", "144")
-    size_menu.grid(row=4, column=1, sticky="ew", padx=(8, 0), pady=(8, 0))
+    size_menu.grid(row=6, column=1, sticky="ew", padx=(8, 0), pady=(8, 0))
 
     apply_filters_check = tk.Checkbutton(container, text="Apply filters?", variable=apply_filters_var)
-    apply_filters_check.grid(row=5, column=0, columnspan=2, sticky="w", pady=(8, 0))
+    apply_filters_check.grid(row=7, column=0, columnspan=2, sticky="w", pady=(8, 0))
+
+    navigate_frame = tk.Frame(container)
+    navigate_frame.grid(row=8, column=0, columnspan=2, sticky="w", pady=(8, 0))
+    navigate_check = tk.Checkbutton(
+        navigate_frame,
+        text="navigate to other page?",
+        variable=navigate_to_other_page_var,
+    )
+    navigate_check.grid(row=0, column=0, sticky="w")
+    info_label = tk.Label(navigate_frame, text="i", fg="#1f5fbf", cursor="hand2")
+    info_label.grid(row=0, column=1, sticky="w", padx=(6, 0))
+    _attach_hover_tooltip(
+        info_label,
+        "verify that term or family page has more than one result page",
+    )
+    navigate_page_frame = tk.Frame(navigate_frame)
+    tk.Label(navigate_page_frame, text="Page").grid(row=0, column=0, sticky="w", padx=(20, 0))
+    navigate_page_spin = tk.Spinbox(
+        navigate_page_frame,
+        from_=1,
+        to=10,
+        width=4,
+        textvariable=navigate_to_page_var,
+    )
+    navigate_page_spin.grid(row=0, column=1, sticky="w", padx=(6, 0))
+    navigate_page_frame.grid(row=0, column=2, sticky="w")
+    navigate_page_frame.grid_remove()
+
+    def _toggle_navigate_page_selector(*_):
+        if navigate_to_other_page_var.get():
+            navigate_page_frame.grid()
+        else:
+            navigate_to_page_var.set(1)
+            navigate_page_frame.grid_remove()
+
+    navigate_to_other_page_var.trace_add("write", _toggle_navigate_page_selector)
+
+    mode_frame = tk.Frame(container)
+    tk.Label(mode_frame, text="Type").grid(row=0, column=0, sticky="w")
+    mode_menu = tk.OptionMenu(mode_frame, search_mode_var, "Normal", "DYM", "Fuzzy", "No Results")
+    mode_menu.grid(row=0, column=1, sticky="ew", padx=(8, 0))
+    mode_frame.grid(row=2, column=0, columnspan=2, sticky="ew", pady=(8, 0))
 
     term_frame = tk.Frame(container)
     tk.Label(term_frame, text="Term").grid(row=0, column=0, sticky="w")
     tk.Entry(term_frame, textvariable=term_var, width=30).grid(row=0, column=1, sticky="ew", padx=(8, 0))
-    term_frame.grid(row=2, column=0, columnspan=2, sticky="ew", pady=(8, 0))
+    term_frame.grid(row=3, column=0, columnspan=2, sticky="ew", pady=(8, 0))
 
     family_frame = tk.Frame(container)
     tk.Label(family_frame, text="Family Page").grid(row=0, column=0, sticky="w")
@@ -138,7 +224,7 @@ def show_test_data_modal() -> dict | None:
     family_frame.grid_remove()
 
     button_frame = tk.Frame(container)
-    button_frame.grid(row=6, column=0, columnspan=2, pady=(12, 0))
+    button_frame.grid(row=9, column=0, columnspan=2, pady=(12, 0))
     tk.Button(button_frame, text="Run!", command=on_run, width=10).grid(row=0, column=0, padx=(0, 8))
     tk.Button(button_frame, text="Cancel", command=on_cancel, width=10).grid(row=0, column=1)
 

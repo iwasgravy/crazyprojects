@@ -1,0 +1,61 @@
+{
+  "url": "https://api-search.dickssportinggoods.com/prodauth/ml/v1/events",
+  "method": "PUT",
+  "query_params": {},
+  "payload": {
+    "parentId": "82dfc399-9721-4e76-8c36-70e3334b4faf",
+    "channel": "web",
+    "id": "379980a7-52f3-4265-bd13-275ab00263f0",
+    "result": {
+      "facets": [],
+      "flags": {
+        "mlBypass": false,
+        "mlGroup": "",
+        "mlRank": false,
+        "mlRewrite": false,
+        "mlSpelling": false
+      },
+      "items": [
+        {
+          "id": "25NIKMMNKCLBBBPHDNFT",
+          "num": 1,
+          "type": "P"
+        },
+        {
+          "id": "25NIKMMNKCLBBBJGGNFB",
+          "num": 2,
+          "type": "P"
+        },
+        {
+          "id": "25NIKMMNKCLBBBCRWNFT",
+          "num": 3,
+          "type": "P"
+        }
+      ],
+      "took": 0,
+      "total": 3,
+      "type": "NRM"
+    },
+    "store": "DSG",
+    "track": {
+      "AdobeMCVID": "63155869139982957392161105063465668874",
+      "CustomerKey": "",
+      "DeviceID": "",
+      "Loyalty": "",
+      "Webstore": ""
+    },
+    "type": "I",
+    "date": "2026-02-20",
+    "search": {
+      "filters": [],
+      "page": 0,
+      "size": 48,
+      "sort": 0,
+      "term": "nike",
+      "type": "SRLP"
+    },
+    "source": "/v2/search",
+    "time": 1771565878873
+  },
+  "raw_payload": null
+}
